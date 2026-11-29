@@ -109,6 +109,12 @@ Skills for working with complex file formats:
   - [Blog post about its development](https://blog.fsck.com/2025/10/23/naming-claude-plugins/)
   - Install from `superpowers-marketplace` plugin
 
+- **[hermes-lekkas/supalock](https://github.com/hermes-lekkas/supalock)** - Open-source security scanner and 8-skill bundle for Supabase and vibe-coded apps (Lovable, Bolt, v0, Cursor, Claude Code)
+  - 128 curated vulnerability patterns across RLS, Postgres privileges, Storage, Auth, Edge Functions, and client secrets
+  - 76 zero-dependency Python static CLI checks with Terminal, JSON, Markdown, and SARIF 2.1.0 outputs
+  - Features `/supalock-audit`, `/supalock-rls`, `/supalock-fix`, and `/supalock-prelaunch` commands
+  - Installation: `/plugin marketplace add hermes-lekkas/supalock` or `npx skills add hermes-lekkas/supalock`
+
 
 ### Individual Skills
 
