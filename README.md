@@ -98,6 +98,7 @@ Skills for working with complex file formats:
 
 ### Collections & Libraries
 
+- **[dialectic-agent-kit](https://github.com/Tomsabay/dialectic-agent-kit)** - Zero-dependency deterministic guardrails for multi-agent debugging & code review: verbatim source citation verifier (`±4` lines), consensus fast-path router, and Git ancestry leakage/prompt CI linter.
 - **[obra/superpowers](https://github.com/obra/superpowers)** - Core skills library for Claude Code with 20+ battle-tested skills including TDD, debugging, and collaboration patterns
   - Features `/brainstorm`, `/write-plan`, `/execute-plan` commands and skills-search tool
   - [superpowers-skills](https://github.com/obra/superpowers-skills) - Community-editable skills repository
