@@ -98,6 +98,7 @@ Skills for working with complex file formats:
 
 ### Collections & Libraries
 
+- **[Firmable/firmable-api-gtm-starter-kit](https://github.com/Firmable/firmable-api-gtm-starter-kit)** - 32 Python and TypeScript recipes for B2B prospecting and account research on the Firmable API, in plan mode by default
 - **[obra/superpowers](https://github.com/obra/superpowers)** - Core skills library for Claude Code with 20+ battle-tested skills including TDD, debugging, and collaboration patterns
   - Features `/brainstorm`, `/write-plan`, `/execute-plan` commands and skills-search tool
   - [superpowers-skills](https://github.com/obra/superpowers-skills) - Community-editable skills repository
