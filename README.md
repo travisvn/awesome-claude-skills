@@ -108,7 +108,8 @@ Skills for working with complex file formats:
   - Uses new techniques that are still being refined and tested (i.e. skills here may change over time)
   - [Blog post about its development](https://blog.fsck.com/2025/10/23/naming-claude-plugins/)
   - Install from `superpowers-marketplace` plugin
-
+  
+- **[Firmable/firmable-mcp](https://github.com/Firmable/firmable-mcp)** - Claude Code plugin marketplace with 22 B2B sales and prospecting skills built on Firmable data
 
 ### Individual Skills
 
