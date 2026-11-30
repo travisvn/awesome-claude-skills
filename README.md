@@ -104,6 +104,10 @@ Skills for working with complex file formats:
   - [Blog: Superpowers](https://blog.fsck.com/2025/10/09/superpowers/) - Author's overview by Jesse Vincent
   - Installation: `/plugin marketplace add obra/superpowers-marketplace`
  
+- **[menteorama/essentials](https://github.com/menteorama/essentials)** - 6 free skills by [Menteorama](https://studio.menteorama.co): safety guardrails (`/careful`), root-cause debugging (`/investigate`), product stress-testing (`/office-hours`), execution principles (`/code`), AI co-creation philosophy (`/core`), and skill routing (`/optimize`)
+  - Installation: `claude plugin marketplace add menteorama/essentials`
+  - The free layer of [Brain Kit](https://brainkit.menteorama.co), a full Claude Code second brain
+
 - **[obra/superpowers-lab](https://github.com/obra/superpowers-lab)** - Experimental skills for `Claude Code Superpowers` (see above)
   - Uses new techniques that are still being refined and tested (i.e. skills here may change over time)
   - [Blog post about its development](https://blog.fsck.com/2025/10/23/naming-claude-plugins/)
