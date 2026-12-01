@@ -128,6 +128,7 @@ Skills for working with complex file formats:
 | **[Expo Skills](https://github.com/expo/skills)** | Official skills by the Expo team for developing Expo apps |
 | **[shadcn/ui](https://ui.shadcn.com/docs/skills)** | Give Claude Code context on shadcn components as well as pattern enforcement |
 | **[get-shit-done](https://github.com/gsd-build/get-shit-done)** | Lightweight meta-prompting, context engineering, and spec-driven development system for Claude Code by TÂCHES |
+| **[Forward Deployed Selling](https://github.com/vonarmen-wq/forward-deployed-selling/tree/main/skills/forward-deployed-selling)** | Sales execution for Claude Code. Thirteen /fds commands research an account from what it publishes, write the message, score the deal and coach the next step. Every figure carries its source or method. |
 
 _More community skills coming soon! Submit a PR to add your skill._
 
