@@ -128,6 +128,7 @@ Skills for working with complex file formats:
 | **[Expo Skills](https://github.com/expo/skills)** | Official skills by the Expo team for developing Expo apps |
 | **[shadcn/ui](https://ui.shadcn.com/docs/skills)** | Give Claude Code context on shadcn components as well as pattern enforcement |
 | **[get-shit-done](https://github.com/gsd-build/get-shit-done)** | Lightweight meta-prompting, context engineering, and spec-driven development system for Claude Code by TÂCHES |
+| **[fablun](https://github.com/Crimson-Pass/fablun-cli)** | Official Agent Skill, zero-dependency CLI, and MCP server for [Fablun](https://fablun.com) AI video & image API (H3 Pro object/character video swap, MAGI-2, Seedance 2.5, Kling 4.0, Veo 3.1, FLUX 3) |
 
 _More community skills coming soon! Submit a PR to add your skill._
 
