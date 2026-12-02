@@ -128,6 +128,7 @@ Skills for working with complex file formats:
 | **[Expo Skills](https://github.com/expo/skills)** | Official skills by the Expo team for developing Expo apps |
 | **[shadcn/ui](https://ui.shadcn.com/docs/skills)** | Give Claude Code context on shadcn components as well as pattern enforcement |
 | **[get-shit-done](https://github.com/gsd-build/get-shit-done)** | Lightweight meta-prompting, context engineering, and spec-driven development system for Claude Code by TÂCHES |
+| **[ship-cro-kit](https://github.com/xuj43761-coder/ship-cro-kit)** | Agent skill (`landing-cro-audit`) for auditing AI-generated landing pages across above-the-fold clarity, mobile overflow, and technical SEO with an 18-point rubric and before/after HTML examples |
 
 _More community skills coming soon! Submit a PR to add your skill._
 
