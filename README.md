@@ -109,6 +109,10 @@ Skills for working with complex file formats:
   - [Blog post about its development](https://blog.fsck.com/2025/10/23/naming-claude-plugins/)
   - Install from `superpowers-marketplace` plugin
 
+- **[integrallis/rankcli](https://github.com/integrallis/rankcli)** - 6 technical SEO, CI regression gating, and AI-crawler (GEO) skills + MCP server for Claude Code (`seo-audit`, `seo-ci-gate`, `ai-crawler-check`, `check-site-before-deploy`, `fix-seo-regressions`, `is-my-site-blocked-from-ai-search`)
+  - Runs 280+ deterministic technical SEO & live AI-crawler checks locally or in CI with zero signup
+  - Installation: `claude plugin marketplace add integrallis/rankcli` then `claude plugin install rankcli@rankcli`
+
 
 ### Individual Skills
 
