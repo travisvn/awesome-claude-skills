@@ -110,6 +110,10 @@ Skills for working with complex file formats:
   - Install from `superpowers-marketplace` plugin
 
 
+- **[unbowedgod/spica-post-mcp](https://github.com/unbowedgod/spica-post-mcp)** - 15 workflow skills and Claude Code plugin for social media publishing, brand kits, auto-crossposting, Marketing CRM, client approval portals and growth analytics backed by the remote OAuth MCP server (`https://app.spicapost.com/mcp`), `spica-cli` and `@spicapost/sdk`
+  - Includes flagship `spica-post` skill plus 14 focused skills (onboarding, inbox triage, winner scaling, client review portals, campaign launch kits, link pages)
+  - Installation: `npx skills add unbowedgod/spica-post-mcp` or `/plugin install spica-post --marketplace unbowedgod/spica-post-mcp`
+
 ### Individual Skills
 
 > These will be broken down into categories once there are enough community skills available to list
