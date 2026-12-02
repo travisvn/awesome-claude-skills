@@ -109,6 +109,12 @@ Skills for working with complex file formats:
   - [Blog post about its development](https://blog.fsck.com/2025/10/23/naming-claude-plugins/)
   - Install from `superpowers-marketplace` plugin
 
+- **[Tencent-RTC/agent-skills](https://github.com/Tencent-RTC/agent-skills)** - 15 Agent Skills for integrating Tencent RTC real-time communication: chat, calls, conferences, live streaming, push, and conversational AI
+  - Covers Chat/IM, audio-video Call, Conference, RTC Engine, TIMPush offline push, and Conversational AI (voice agents, AI customer service, oral coach, realtime interpreter)
+  - Supports Web, iOS, Android, HarmonyOS NEXT, Flutter, and Electron across Claude Code, Cursor, CodeBuddy, and Codex
+  - Includes `/sdk-log` workflow for manual TRTC, IM, TUI, and crash log troubleshooting
+  - Installation: `npx -y @tencent-rtc/trtc-agent-skills@latest add` (auto-detects installed IDEs and sets up MCP)
+  - [Documentation](https://trtc.io/document) · [中文 README](https://github.com/Tencent-RTC/agent-skills/blob/main/README.zh.md) · MIT License
 
 ### Individual Skills
 
