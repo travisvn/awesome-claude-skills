@@ -133,6 +133,7 @@ _More community skills coming soon! Submit a PR to add your skill._
 
 ### Tools
 
+- **[Agent Nexus](https://github.com/Strategiumfinancepartner/AgentNexus)** - Dynamic MCP tool discovery, real-time availability probes, and schema verification for Claude Code skills and agents
 - **[yusufkaraaslan/Skill_Seekers](https://github.com/yusufkaraaslan/Skill_Seekers)** - Convert documentation websites into Claude Skills
 
 ## ✏️ Creating Your First Skill
