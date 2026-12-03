@@ -110,6 +110,10 @@ Skills for working with complex file formats:
   - Install from `superpowers-marketplace` plugin
 
 
+
+- **[opvia/gxp-agent-skills](https://github.com/opvia/gxp-agent-skills)** - 13 open-source `SKILL.md` skills for pharma, biotech, and MedTech GxP compliance (FDA Form 483/QMSR citations, 21 CFR Part 11 & CSA validation, USP <797> BUD, Orange/Purple Book, 510(k)/PMA lookups)
+  - Pairs with Seal’s zero-auth [FDA & GxP MCP server](https://github.com/opvia/seal-gxp-mcp) (`https://seal.run/api/mcp`) and CC0 [FDA datasets](https://github.com/opvia/fda-gxp-datasets)
+
 ### Individual Skills
 
 > These will be broken down into categories once there are enough community skills available to list
