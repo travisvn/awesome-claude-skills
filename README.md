@@ -128,6 +128,7 @@ Skills for working with complex file formats:
 | **[Expo Skills](https://github.com/expo/skills)** | Official skills by the Expo team for developing Expo apps |
 | **[shadcn/ui](https://ui.shadcn.com/docs/skills)** | Give Claude Code context on shadcn components as well as pattern enforcement |
 | **[get-shit-done](https://github.com/gsd-build/get-shit-done)** | Lightweight meta-prompting, context engineering, and spec-driven development system for Claude Code by TÂCHES |
+| **[oursmeme-agent-skills](https://github.com/muranwirebaugh-cmyk/oursmeme-agent-skills)** | BNB Chain perpetual DEX and Binance Agentic Wallet skills (48-tool remote MCP + 50-tool BAW MCP) for 0-Fee and 0.02% OI-balanced Low-Fee BTC, ETH, and 24/7 Gold perp markets with bounded session permissions |
 
 _More community skills coming soon! Submit a PR to add your skill._
 
