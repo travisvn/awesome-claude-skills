@@ -109,6 +109,9 @@ Skills for working with complex file formats:
   - [Blog post about its development](https://blog.fsck.com/2025/10/23/naming-claude-plugins/)
   - Install from `superpowers-marketplace` plugin
 
+- **[TobeMagic/aimagician-skills](https://github.com/TobeMagic/aimagician-skills)** - Agent skill catalog for Codex, Claude, Cursor, OpenCode, Gemini, Hermes, and Copilot
+  - Engineering workflow, system prompts, papers, research, open-source architecture comparison, README visuals, and a host sync script
+  - Installation: `npx skills add TobeMagic/aimagician-skills`
 
 ### Individual Skills
 
