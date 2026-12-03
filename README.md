@@ -128,6 +128,7 @@ Skills for working with complex file formats:
 | **[Expo Skills](https://github.com/expo/skills)** | Official skills by the Expo team for developing Expo apps |
 | **[shadcn/ui](https://ui.shadcn.com/docs/skills)** | Give Claude Code context on shadcn components as well as pattern enforcement |
 | **[get-shit-done](https://github.com/gsd-build/get-shit-done)** | Lightweight meta-prompting, context engineering, and spec-driven development system for Claude Code by TÂCHES |
+| **[oposto-skills](https://github.com/oposto-app/oposto-skills)** | Social media writing skills: hooks, story loops, captions, carousels, short video scripts and founder posts on LinkedIn, plus a plugin for the Oposto MCP server |
 
 _More community skills coming soon! Submit a PR to add your skill._
 
