@@ -128,6 +128,7 @@ Skills for working with complex file formats:
 | **[Expo Skills](https://github.com/expo/skills)** | Official skills by the Expo team for developing Expo apps |
 | **[shadcn/ui](https://ui.shadcn.com/docs/skills)** | Give Claude Code context on shadcn components as well as pattern enforcement |
 | **[get-shit-done](https://github.com/gsd-build/get-shit-done)** | Lightweight meta-prompting, context engineering, and spec-driven development system for Claude Code by TÂCHES |
+| **[mcpmails-physical](https://github.com/FlicLabs/mcpmails/tree/main/skills/mcpmails-physical)** | Send real physical USPS letters, Certified Mail, photo postcards, checks, Bulk CSV, and Every Door Direct Mail (EDDM) drops end-to-end via MCP & Base Mainnet USDC (`x402`) or Stripe |
 
 _More community skills coming soon! Submit a PR to add your skill._
 
