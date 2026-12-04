@@ -129,6 +129,8 @@ Skills for working with complex file formats:
 | **[shadcn/ui](https://ui.shadcn.com/docs/skills)** | Give Claude Code context on shadcn components as well as pattern enforcement |
 | **[get-shit-done](https://github.com/gsd-build/get-shit-done)** | Lightweight meta-prompting, context engineering, and spec-driven development system for Claude Code by TÂCHES |
 
+| **[claimdiff](https://github.com/zhiyuanvision-lang/ClaimDiff/tree/main/packages/claude-plugin/skills/claimdiff)** | Verify what your AI coding agent says it built against the real `git diff` — clickable feature-to-hunk guide with warnings for unimplemented claims and silent edits (100% local) |
+
 _More community skills coming soon! Submit a PR to add your skill._
 
 ### Tools
