@@ -128,6 +128,7 @@ Skills for working with complex file formats:
 | **[Expo Skills](https://github.com/expo/skills)** | Official skills by the Expo team for developing Expo apps |
 | **[shadcn/ui](https://ui.shadcn.com/docs/skills)** | Give Claude Code context on shadcn components as well as pattern enforcement |
 | **[get-shit-done](https://github.com/gsd-build/get-shit-done)** | Lightweight meta-prompting, context engineering, and spec-driven development system for Claude Code by TÂCHES |
+| **[iphone-control](https://github.com/Derrors/iphone-control)** | Claude Code plugin and single-binary Rust MCP server for controlling real iPhones and iPads over USB or Wi-Fi from Linux and macOS — native iOS 27+ support (no Xcode, jailbreak, or Apple ID), auto-resigning WDA on iOS 17–26, batching, mid-run steering, and approval gates |
 
 _More community skills coming soon! Submit a PR to add your skill._
 
