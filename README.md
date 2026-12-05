@@ -128,6 +128,7 @@ Skills for working with complex file formats:
 | **[Expo Skills](https://github.com/expo/skills)** | Official skills by the Expo team for developing Expo apps |
 | **[shadcn/ui](https://ui.shadcn.com/docs/skills)** | Give Claude Code context on shadcn components as well as pattern enforcement |
 | **[get-shit-done](https://github.com/gsd-build/get-shit-done)** | Lightweight meta-prompting, context engineering, and spec-driven development system for Claude Code by TÂCHES |
+| **[AlertOnDown SRE & Uptime Monitoring](https://github.com/dubeychandan996/alertondown-mcp)** | Official SRE skill + hosted OAuth 2.1 MCP server for multi-ASN uptime monitoring, 5-stage HTTP timing waterfalls, SSL/DNSBL checks, cron heartbeats, and Monitoring-as-Code (`npx skills add dubeychandan996/alertondown-mcp`) |
 
 _More community skills coming soon! Submit a PR to add your skill._
 
