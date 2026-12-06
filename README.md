@@ -110,6 +110,10 @@ Skills for working with complex file formats:
   - Install from `superpowers-marketplace` plugin
 
 
+- **[jeremy665/AI-SEO-Agent](https://github.com/jeremy665/AI-SEO-Agent)** - 13 MIT-licensed SEO & AEO skills for Claude Code (technical site audits, live Google Search Console quick wins, real keyword search volume, AI citation checks, and CMS publishing)
+  - Installation: `npx skills add jeremy665/AI-SEO-Agent`
+  - Paired with our officially approved [Claude Directory Connector](https://claude.ai/directory/connectors/the-seo-agent) (23 OAuth 2.1 MCP tools)
+
 ### Individual Skills
 
 > These will be broken down into categories once there are enough community skills available to list
