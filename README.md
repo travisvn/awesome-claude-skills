@@ -128,11 +128,13 @@ Skills for working with complex file formats:
 | **[Expo Skills](https://github.com/expo/skills)** | Official skills by the Expo team for developing Expo apps |
 | **[shadcn/ui](https://ui.shadcn.com/docs/skills)** | Give Claude Code context on shadcn components as well as pattern enforcement |
 | **[get-shit-done](https://github.com/gsd-build/get-shit-done)** | Lightweight meta-prompting, context engineering, and spec-driven development system for Claude Code by TÂCHES |
+| **[AutoSearch](https://github.com/0xmariowu/Autosearch)** | Open-source deep research skill and MCP server spanning 40 real search channels (academic, code, forums, and 15 native Chinese sources) with cited, deduplicated results |
 
 _More community skills coming soon! Submit a PR to add your skill._
 
 ### Tools
 
+- **[0xmariowu/AgentLint](https://github.com/0xmariowu/AgentLint)** - Static linter (58 evidence-backed checks + free browser checker at [agentlint.app](https://www.agentlint.app/check/)) for auditing `CLAUDE.md`, `AGENTS.md`, and Claude Code rules/skills
 - **[yusufkaraaslan/Skill_Seekers](https://github.com/yusufkaraaslan/Skill_Seekers)** - Convert documentation websites into Claude Skills
 
 ## ✏️ Creating Your First Skill
