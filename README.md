@@ -134,6 +134,7 @@ _More community skills coming soon! Submit a PR to add your skill._
 ### Tools
 
 - **[yusufkaraaslan/Skill_Seekers](https://github.com/yusufkaraaslan/Skill_Seekers)** - Convert documentation websites into Claude Skills
+- **[Gressi-177/orca-flow](https://github.com/Gressi-177/orca-flow)** - Zero-dependency CLI and 11-skill workflow kit for Claude Code and Codex featuring PreToolUse worktree/secret guardrails, local JSONL session/cache-hit audits (`npx orca-flow stats`), and rebase-safe `git patch-id` CI seals
 
 ## ✏️ Creating Your First Skill
 
