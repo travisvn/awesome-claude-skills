@@ -134,6 +134,7 @@ _More community skills coming soon! Submit a PR to add your skill._
 ### Tools
 
 - **[yusufkaraaslan/Skill_Seekers](https://github.com/yusufkaraaslan/Skill_Seekers)** - Convert documentation websites into Claude Skills
+- [theluckystrike/sec-edgar-filings-10k-8k-mcp](https://github.com/theluckystrike/sec-edgar-filings-10k-8k-mcp) - Zero-key MCP server giving Claude live access to SEC EDGAR 10-K, 10-Q, 8-K, and Form 4 filings ([hosted docs](https://mcpstamp.com/free-servers/sec-edgar-filings-10k-8k-mcp/)).
 
 ## ✏️ Creating Your First Skill
 
