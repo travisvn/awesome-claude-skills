@@ -109,6 +109,9 @@ Skills for working with complex file formats:
   - [Blog post about its development](https://blog.fsck.com/2025/10/23/naming-claude-plugins/)
   - Install from `superpowers-marketplace` plugin
 
+- **[claude-editing-skills](https://github.com/pihu26112005/claude-editing-skills)** - 85 skills for short-form video: AI story reels (Ghibli Stickman Story, One-Take Ink Story), motion styles, animated graphics and captions over your own footage
+  - Installation: `/plugin marketplace add pihu26112005/claude-editing-skills`
+
 
 ### Individual Skills
 
