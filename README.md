@@ -451,3 +451,4 @@ A: For skills from git repositories, pull the latest changes. For manually insta
 ## 🤝 Contributing
 
 Contributions welcome! See [contribution guidelines](CONTRIBUTING.md) for details. To add a skill or resource: fork, add to appropriate section, submit PR.
+| **[wiredag](https://github.com/zhiyuanvision-lang/WireDag/tree/main/packages/claude-plugin/skills/wiredag)** | Design and audit polyglot layered experiment DAGs (`*.wiredag.yaml`) with content-addressed Arrow caching, 1s A/B replay, and 4-layer data-leakage & cross-language overflow auditing |
