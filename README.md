@@ -98,6 +98,7 @@ Skills for working with complex file formats:
 
 ### Collections & Libraries
 
+- **[betasoftyazilim/mastersuite](https://github.com/betasoftyazilim/mastersuite)** - Minimum-token engineering plugin with 61 MCP tools, `agent-browser` UI testing, OWASP 2025 security, 2026 SEO/PageSpeed audits, and auto-injected self-learning memory.
 - **[obra/superpowers](https://github.com/obra/superpowers)** - Core skills library for Claude Code with 20+ battle-tested skills including TDD, debugging, and collaboration patterns
   - Features `/brainstorm`, `/write-plan`, `/execute-plan` commands and skills-search tool
   - [superpowers-skills](https://github.com/obra/superpowers-skills) - Community-editable skills repository
