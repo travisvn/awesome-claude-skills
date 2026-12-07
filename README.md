@@ -393,6 +393,7 @@ _Video tutorials coming soon! Have a good video about Claude Skills? Submit a PR
 - [Official Skills Repository Issues](https://github.com/anthropics/skills/issues)
 - [Claude Documentation](https://docs.claude.com/)
 - [Community Discussions](https://github.com/anthropics/skills/discussions)
+- **[warmpass](https://github.com/zhiyuanvision-lang/WarmPass/tree/main/packages/claude-plugin/skills/warmpass)** - Structure and consume compact `< 1,500-token` cross-agent live workspace handoff capsules preserving locked decisions, ruled-out dead ends, scoped dirty files, and next actions across coding agents.
 
 </details>
 
