@@ -128,6 +128,7 @@ Skills for working with complex file formats:
 | **[Expo Skills](https://github.com/expo/skills)** | Official skills by the Expo team for developing Expo apps |
 | **[shadcn/ui](https://ui.shadcn.com/docs/skills)** | Give Claude Code context on shadcn components as well as pattern enforcement |
 | **[get-shit-done](https://github.com/gsd-build/get-shit-done)** | Lightweight meta-prompting, context engineering, and spec-driven development system for Claude Code by TÂCHES |
+| **[tauri-to-gouri](https://github.com/choism4/gouri/tree/main/skills/tauri-to-gouri)** | Deterministic playbook for migrating Tauri v2 desktop apps to Gouri's Pure Go (`CGO_ENABLED=0`) runtime without modifying frontend `@tauri-apps/api` calls |
 
 _More community skills coming soon! Submit a PR to add your skill._
 
