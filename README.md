@@ -128,6 +128,7 @@ Skills for working with complex file formats:
 | **[Expo Skills](https://github.com/expo/skills)** | Official skills by the Expo team for developing Expo apps |
 | **[shadcn/ui](https://ui.shadcn.com/docs/skills)** | Give Claude Code context on shadcn components as well as pattern enforcement |
 | **[get-shit-done](https://github.com/gsd-build/get-shit-done)** | Lightweight meta-prompting, context engineering, and spec-driven development system for Claude Code by TÂCHES |
+| **[structmint-automation](https://github.com/stqnbapxao-source/structmint-b2b-automation-kit/tree/main/skills/structmint-automation)** | MIT skill + 8-tool MCP server (zero-auth Streamable HTTP & zero-dep `npx`) for scanned PDF RapidOCR, PDF table diffs, Whisper podcast transcription, R2/S3 bulk WebP media, Sheets sync, dataset dedupe, 2x/4x upscaling & bulk PageSpeed CWV audits |
 
 _More community skills coming soon! Submit a PR to add your skill._
 
