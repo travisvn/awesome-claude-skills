@@ -112,6 +112,8 @@ Skills for working with complex file formats:
 
 ### Individual Skills
 
+- **[m8500321/claude-desktop-cn-toolkit](https://github.com/m8500321/claude-desktop-cn-toolkit)** - Read-only diagnostic toolkit & Skill (\SKILL.md\) for troubleshooting Claude Desktop 3P Gateway policies, official signature verification, and account/KYC recovery checklists. ([Diagnostic Page](https://m8500321.github.io/claude-desktop-cn-toolkit/))
+
 > These will be broken down into categories once there are enough community skills available to list
 
 | Skill | Description |
