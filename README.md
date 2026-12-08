@@ -109,6 +109,8 @@ Skills for working with complex file formats:
   - [Blog post about its development](https://blog.fsck.com/2025/10/23/naming-claude-plugins/)
   - Install from `superpowers-marketplace` plugin
 
+- **[betasoftyazilim/mastersuite](https://github.com/betasoftyazilim/mastersuite)** - Multi-platform engineering plugin & 63-tool MCP server with modular skills (`tdd`, `handoff`, `security-audit`, `systematic-debugging`), progressive rule injection, and CI-verified security/UI/SEO gates.
+
 
 ### Individual Skills
 
