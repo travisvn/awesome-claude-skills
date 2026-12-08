@@ -127,6 +127,7 @@ Skills for working with complex file formats:
 | **[frontend-slides](https://github.com/zarazhangrui/frontend-slides)** | Create animation-rich HTML presentations — from scratch or by converting PowerPoint files |
 | **[Expo Skills](https://github.com/expo/skills)** | Official skills by the Expo team for developing Expo apps |
 | **[shadcn/ui](https://ui.shadcn.com/docs/skills)** | Give Claude Code context on shadcn components as well as pattern enforcement |
+| **[JGuang Skills](https://github.com/jiguang132/jguang-skills)** | 23 bilingual Agent Skills and a free zero-auth MCP server ([jiguang132.com](https://jiguang132.com/agents)) for verified UI design systems, shadcn registries, 35,000+ SVG icons, 7,600+ brand/AI logos, Next.js templates, and video style packs |
 | **[get-shit-done](https://github.com/gsd-build/get-shit-done)** | Lightweight meta-prompting, context engineering, and spec-driven development system for Claude Code by TÂCHES |
 
 _More community skills coming soon! Submit a PR to add your skill._
