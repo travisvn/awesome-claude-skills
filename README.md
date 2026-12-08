@@ -112,6 +112,7 @@ Skills for working with complex file formats:
 
 ### Individual Skills
 
+- **[Student AI Study Loop](https://github.com/BradleyBrewington/student-ai-study-loop)** - Hint-first Socratic handwriting STEM tutor and handwritten-notes-to-Anki/Obsidian skills for students using iPad Apple Pencil notes (screenshots, PDFs, or read-only InkDraft MCP sync).
 > These will be broken down into categories once there are enough community skills available to list
 
 | Skill | Description |
