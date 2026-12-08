@@ -128,6 +128,7 @@ Skills for working with complex file formats:
 | **[Expo Skills](https://github.com/expo/skills)** | Official skills by the Expo team for developing Expo apps |
 | **[shadcn/ui](https://ui.shadcn.com/docs/skills)** | Give Claude Code context on shadcn components as well as pattern enforcement |
 | **[get-shit-done](https://github.com/gsd-build/get-shit-done)** | Lightweight meta-prompting, context engineering, and spec-driven development system for Claude Code by TÂCHES |
+| **[imba-agent](https://github.com/IMBAwallet/agent-mcp/tree/main/skills/imba-agent)** | Official MIT Agent Skill, Claude Code plugin & MCP server for prepaid virtual Visa/Mastercard cards, 150+ country travel eSIMs, and ~20,000 gift cards funded with USDT/TON/BTC |
 
 _More community skills coming soon! Submit a PR to add your skill._
 
