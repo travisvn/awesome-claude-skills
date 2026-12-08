@@ -128,6 +128,7 @@ Skills for working with complex file formats:
 | **[Expo Skills](https://github.com/expo/skills)** | Official skills by the Expo team for developing Expo apps |
 | **[shadcn/ui](https://ui.shadcn.com/docs/skills)** | Give Claude Code context on shadcn components as well as pattern enforcement |
 | **[get-shit-done](https://github.com/gsd-build/get-shit-done)** | Lightweight meta-prompting, context engineering, and spec-driven development system for Claude Code by TÂCHES |
+| **[PostgresAI Postgres 17-19 Skills](https://github.com/postgres-ai/postgresai/tree/main/skills)** | Apache-2.0 PostgreSQL 17-19 engineering skill pack: zero-downtime migrations, query tuning, schema design, production operations, lock/plan testing, internals hacking, and observability (`npx pgai skills`) |
 
 _More community skills coming soon! Submit a PR to add your skill._
 
