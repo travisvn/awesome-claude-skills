@@ -105,6 +105,9 @@ Skills for working with complex file formats:
   - Installation: `/plugin marketplace add obra/superpowers-marketplace`
  
 - **[obra/superpowers-lab](https://github.com/obra/superpowers-lab)** - Experimental skills for `Claude Code Superpowers` (see above)
+- **[yazhi-skills](https://github.com/yazhi-lem/yazhi-skills)** - 143 agent skills for a Tamil-first, self-hosted AI stack: idea-to-client engineering, Tamil script and language, security review, design, and ops workflows
+  - Ships its own routing golden set, per-collection health gate, and a certification registry, so the eval tooling lives in the repository rather than in a blog post
+  - Installation: `/plugin marketplace add yazhi-lem/yazhi-skills`
   - Uses new techniques that are still being refined and tested (i.e. skills here may change over time)
   - [Blog post about its development](https://blog.fsck.com/2025/10/23/naming-claude-plugins/)
   - Install from `superpowers-marketplace` plugin
