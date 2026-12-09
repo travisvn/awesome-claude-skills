@@ -128,6 +128,7 @@ Skills for working with complex file formats:
 | **[Expo Skills](https://github.com/expo/skills)** | Official skills by the Expo team for developing Expo apps |
 | **[shadcn/ui](https://ui.shadcn.com/docs/skills)** | Give Claude Code context on shadcn components as well as pattern enforcement |
 | **[get-shit-done](https://github.com/gsd-build/get-shit-done)** | Lightweight meta-prompting, context engineering, and spec-driven development system for Claude Code by TÂCHES |
+| **[genjutsu](https://github.com/AThevon/genjutsu)** | Motion, micro-interactions and design systems for Web, Jetpack Compose and SwiftUI, plus whole websites built with subagents; proposes the plan before writing code |
 
 _More community skills coming soon! Submit a PR to add your skill._
 
