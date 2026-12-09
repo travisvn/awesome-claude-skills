@@ -129,7 +129,7 @@ Skills for working with complex file formats:
 | **[shadcn/ui](https://ui.shadcn.com/docs/skills)** | Give Claude Code context on shadcn components as well as pattern enforcement |
 | **[get-shit-done](https://github.com/gsd-build/get-shit-done)** | Lightweight meta-prompting, context engineering, and spec-driven development system for Claude Code by TÂCHES |
 
-| **[postscanmail (postscanmail-mcp)](https://github.com/thoughtpunch/postscanmail-mcp/tree/main/.agents/skills/postscanmail)** | Unofficial skill, CLI, local OCR archive (SQLite FTS5), and 27-tool MCP server for searching, triaging, and auditing PostScan Mail virtual mailboxes |
+| **[postscanmail (postscanmail-mcp)](https://github.com/thoughtpunch/postscanmail-mcp/tree/main/.agents/skills/postscanmail)** | Unofficial skill, CLI, local OCR archive (SQLite FTS5), and 27-tool MCP server for [PostScan Mail](https://www.postscanmail.com) (a virtual postal mailbox service that receives real-world physical paper mail and scans letters to PDF) — search, read, visually inspect, and safely triage physical mail |
 
 _More community skills coming soon! Submit a PR to add your skill._
 
