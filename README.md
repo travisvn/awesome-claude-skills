@@ -327,6 +327,7 @@ _Video tutorials coming soon! Have a good video about Claude Skills? Submit a PR
 - **Prompt injection attacks** could be amplified through compromised skills
 - **Sandboxing limitations** - Understand the security model before enterprise deployment
 - **Security research**: [Weaponizing Claude Code Skills](https://medium.com/@yossifqassim/weaponizing-claude-code-skills-from-5-5-to-remote-shell-a14af2d109c9) - Analysis of potential security risks
+- **Pre-install scanning**: [awesome-safe-claude-skills](https://github.com/skillnest-dev/awesome-safe-claude-skills) - Curated skills that passed a weekly static scan for remote scripts piped into a shell, auto-running hooks, bundled MCP servers and credential access; high-risk and unscanned skills are left out
 
 ### Best Practices
 
