@@ -128,7 +128,7 @@ Skills for working with complex file formats:
 | **[Expo Skills](https://github.com/expo/skills)** | Official skills by the Expo team for developing Expo apps |
 | **[shadcn/ui](https://ui.shadcn.com/docs/skills)** | Give Claude Code context on shadcn components as well as pattern enforcement |
 | **[get-shit-done](https://github.com/gsd-build/get-shit-done)** | Lightweight meta-prompting, context engineering, and spec-driven development system for Claude Code by TÂCHES |
-| **[tivrin-job-search](https://github.com/Tivrin/tivrin-claude-cursor-skills)** | Search 600,000+ live direct-employer jobs, benchmark employer-stated salaries across global markets, and grade ATS resume-to-JD fit via zero-auth MCP and OpenAPI 3.1 |
+| **[tivrin-job-search](https://github.com/Tivrin/tivrin-claude-cursor-skills)** | Search 500,000+ live direct-employer jobs across 28 global markets, benchmark employer-stated salaries, and grade ATS resume-to-JD fit via zero-auth MCP and OpenAPI 3.1 |
 
 _More community skills coming soon! Submit a PR to add your skill._
 
