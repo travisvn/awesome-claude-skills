@@ -101,6 +101,7 @@ Skills for working with complex file formats:
 - **[obra/superpowers](https://github.com/obra/superpowers)** - Core skills library for Claude Code with 20+ battle-tested skills including TDD, debugging, and collaboration patterns
   - Features `/brainstorm`, `/write-plan`, `/execute-plan` commands and skills-search tool
   - [superpowers-skills](https://github.com/obra/superpowers-skills) - Community-editable skills repository
+  - [lets-build](https://github.com/seropaski/lets-build) - Spec-driven development skills for AI coding agents: plan, implement, review, ship. Requirements, plans and ADRs live in the repo as plain markdown, so new sessions resume from the repo instead of chat history; clarifying questions are asked in batches and each milestone gets separate validating and reviewing subagents. Install with `npx skills add seropaski/lets-build`.
   - [Blog: Superpowers](https://blog.fsck.com/2025/10/09/superpowers/) - Author's overview by Jesse Vincent
   - Installation: `/plugin marketplace add obra/superpowers-marketplace`
  
