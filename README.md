@@ -221,6 +221,7 @@ The easiest way to create a skill is to use the built-in `skill-creator`:
 - [Equipping Agents with Skills](https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills) - Engineering deep dive on Agent Skills
 - [Claude Developer Platform](https://docs.claude.com/) - Official documentation
 - [Skills API Endpoint](https://platform.claude.com/docs/en/api/beta/skills) - `/v1/skills` API documentation
+- [SpecStream](https://specstream.ai): Live web data engine and MCP server for cited web search, page extraction, and structured B2B dataset queries.
 
 ### Repositories & Examples
 
