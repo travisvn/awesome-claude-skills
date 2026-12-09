@@ -128,6 +128,7 @@ Skills for working with complex file formats:
 | **[Expo Skills](https://github.com/expo/skills)** | Official skills by the Expo team for developing Expo apps |
 | **[shadcn/ui](https://ui.shadcn.com/docs/skills)** | Give Claude Code context on shadcn components as well as pattern enforcement |
 | **[get-shit-done](https://github.com/gsd-build/get-shit-done)** | Lightweight meta-prompting, context engineering, and spec-driven development system for Claude Code by TÂCHES |
+| **[prodseal](https://github.com/0xheycat/prodseal)** | Zero-dependency codebase preflight scanner (66 rules, pre-bucket secret redaction, SARIF 2.1.0), deterministic 5-pillar readiness scorer, and headless CDP DOM probe (`skills/prodseal/SKILL.md` + `dist/claude-skill.zip`, MIT) |
 
 _More community skills coming soon! Submit a PR to add your skill._
 
