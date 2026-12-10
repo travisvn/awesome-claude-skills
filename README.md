@@ -112,6 +112,8 @@ Skills for working with complex file formats:
 
 ### Individual Skills
 
+- **[llm-video-analysis](https://github.com/Yanglane2021/llm-video-analysis-skill)** - Cloud short-video analysis, speech transcription, timestamped scene/keyframe breakdown, and shooting script drafting via LLMAnalyzeVideo.
+
 > These will be broken down into categories once there are enough community skills available to list
 
 | Skill | Description |
