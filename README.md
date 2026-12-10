@@ -134,6 +134,7 @@ _More community skills coming soon! Submit a PR to add your skill._
 ### Tools
 
 - **[yusufkaraaslan/Skill_Seekers](https://github.com/yusufkaraaslan/Skill_Seekers)** - Convert documentation websites into Claude Skills
+- **[Skillab](https://skillab.online/)** - Free library of 34 open-source AI skills and agent templates with live output previews and downloadable ZIP kits
 
 ## ✏️ Creating Your First Skill
 
