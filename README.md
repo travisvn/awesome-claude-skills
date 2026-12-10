@@ -108,7 +108,7 @@ Skills for working with complex file formats:
   - Uses new techniques that are still being refined and tested (i.e. skills here may change over time)
   - [Blog post about its development](https://blog.fsck.com/2025/10/23/naming-claude-plugins/)
   - Install from `superpowers-marketplace` plugin
-
+- **[paprika3d](https://github.com/Keeno-Corp/paprika3d)** - Three.js, React Three Fiber, and WebGL Claude Code plugin and skills (`paprika-make`, `threejs-game`, `threejs-screenshot`, `threejs-play`, `threejs-perf`) paired with a headless Chrome MCP server ([docs](https://paprika3d.com/docs)).
 
 ### Individual Skills
 
