@@ -110,6 +110,10 @@ Skills for working with complex file formats:
   - Install from `superpowers-marketplace` plugin
 
 
+- **[clearstream-api/clearstream-agent-skills](https://github.com/clearstream-api/clearstream-agent-skills)** - Six pure-HTTP MIT-licensed agent skills for SEC EDGAR XBRL & Form 4 filings, technical SEO & AI-search GEO audits, YouTube transcripts & RAG chunks, LinkedIn & ATS jobs enrichment, Google Ads spy, and Shopify store intel
+  - Verified install via `npx skills add clearstream-api/clearstream-agent-skills` (6 validated `SKILL.md` packages)
+  - Companion MIT MCP server (`npx -y clearstream-mcp`, Official MCP Registry `io.github.clearstream-api/clearstream-mcp`, Glama rated B)
+
 ### Individual Skills
 
 > These will be broken down into categories once there are enough community skills available to list
