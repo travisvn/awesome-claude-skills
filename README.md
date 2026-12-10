@@ -109,6 +109,11 @@ Skills for working with complex file formats:
   - [Blog post about its development](https://blog.fsck.com/2025/10/23/naming-claude-plugins/)
   - Install from `superpowers-marketplace` plugin
 
+- **[Zq1641/ai-cinema-pipeline](https://github.com/Zq1641/ai-cinema-pipeline)** - Gate-enforced AI filmmaking & video production studio (`11 skills` + `17 Python validators`, bilingual EN/中文) delivering Hollywood `.docx` screenplays, 8-sheet continuity `.xlsx` workbooks, 6/4-grid character cards, `@MAP`/`@ROUTE` blocking diagrams, Blender EEVEE 3D previs, and pure raw video prompts
+  - Includes 4 shipped 1080p short films, side-by-side Blender EEVEE ⟶ live-action V2V comparison, 5 real production packages, and a runnable 45s starter demo
+  - Interactive docs: [zq1641.github.io/ai-cinema-pipeline](https://zq1641.github.io/ai-cinema-pipeline/)
+  - One-command install: `curl -fsSL https://raw.githubusercontent.com/Zq1641/ai-cinema-pipeline/main/install.sh | bash`
+
 
 ### Individual Skills
 
