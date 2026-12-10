@@ -108,6 +108,10 @@ Skills for working with complex file formats:
   - Uses new techniques that are still being refined and tested (i.e. skills here may change over time)
   - [Blog post about its development](https://blog.fsck.com/2025/10/23/naming-claude-plugins/)
   - Install from `superpowers-marketplace` plugin
+ 
+- **[testland/qa](https://github.com/testland/qa)** - Plugin marketplace of 300+ QA skills and 70+ agents for test automation, API, load, security, accessibility, mobile and manual testing
+  - Role bundles install a whole testing role in one command, starting with `qa-starter`
+  - Installation: `/plugin marketplace add testland/qa`, then `/plugin install qa-starter@testland-qa`
 
 
 ### Individual Skills
