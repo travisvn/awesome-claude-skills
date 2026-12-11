@@ -110,6 +110,11 @@ Skills for working with complex file formats:
   - Install from `superpowers-marketplace` plugin
 
 
+- **[cygaco/skills](https://github.com/cygaco/skills)** - Four zero-dependency, MIT-licensed portable SKILL.md packs for Claude Code and compatible agents (Node.js 20+ stdlib only)
+  - Includes /lastmile (9-area read-only pre-launch audit), /competitor (SSRF-guarded source-verified briefs), /twin (read-only decision ledger Q&A), and /plain (zero-LLM-call local plain-English command router)
+  - Verified via clean-room empty-project install CI on Windows and Linux
+  - [Docs & Usage Guides](https://www.vladz.ai/skills) - Overview and setup instructions by Vladislav Zhirnov
+
 ### Individual Skills
 
 > These will be broken down into categories once there are enough community skills available to list
