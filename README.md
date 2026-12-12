@@ -109,6 +109,10 @@ Skills for working with complex file formats:
   - [Blog post about its development](https://blog.fsck.com/2025/10/23/naming-claude-plugins/)
   - Install from `superpowers-marketplace` plugin
 
+- **[871922384/jikeyan-agent-skills](https://github.com/871922384/jikeyan-agent-skills)** - 17 cross-platform Agent Skills for clinical research workflows and shift-work scheduling (MIT)
+  - Covers biostatistics test selection, sample size, meta-analysis, network meta-analysis, competing risks, diagnostic ROC/DCA, Kaplan-Meier survival, Table 1/2, RCT randomization, GRADE, Rubin's rules, CONSORT/STROBE/PRISMA checklists, OA journal discovery, and 2027 shift `.ics` calendars
+  - Companion 25-tool no-auth MCP server: [jikeyan-research-mcp](https://github.com/871922384/jikeyan-research-mcp)
+
 
 ### Individual Skills
 
