@@ -128,6 +128,7 @@ Skills for working with complex file formats:
 | **[Expo Skills](https://github.com/expo/skills)** | Official skills by the Expo team for developing Expo apps |
 | **[shadcn/ui](https://ui.shadcn.com/docs/skills)** | Give Claude Code context on shadcn components as well as pattern enforcement |
 | **[get-shit-done](https://github.com/gsd-build/get-shit-done)** | Lightweight meta-prompting, context engineering, and spec-driven development system for Claude Code by TÂCHES |
+| **[domainsense](https://github.com/FlicLabs/domainsense-mcp/tree/main/skills/domainsense)** | Zero-auth live IANA RDAP and Cloudflare DNS-over-HTTPS (`NS`/`A`/`AAAA`/`MX`/`TXT`/`CAA`) domain intelligence, 1,435+ IANA TLD Atlas, 4-domain comparison, and Verisign DNIB market pulse via Streamable HTTP MCP (`https://domainsense.org/mcp`) |
 
 _More community skills coming soon! Submit a PR to add your skill._
 
