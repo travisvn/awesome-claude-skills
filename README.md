@@ -133,7 +133,8 @@ _More community skills coming soon! Submit a PR to add your skill._
 
 ### Tools
 
-- **[yusufkaraaslan/Skill_Seekers](https://github.com/yusufkaraaslan/Skill_Seekers)** - Convert documentation websites into Claude Skills
+- **[yusufkaraaslan/Skill_Seekers](https://github.com/yusufkaraaslan/Skill_Seekers)** - Convert documentation websites into Claude
+- **[ApatheticMioz/clawguard](https://github.com/ApatheticMioz/clawguard)** - Zero-dependency CLI that audits AI agent infrastructure: harness configs, MCP server definitions, and SKILL.md files against 22 security rules mapped to 2026 incidents; git-history audit, CI drift gating, SARIF output Skills
 
 ## ✏️ Creating Your First Skill
 
