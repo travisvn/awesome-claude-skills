@@ -134,6 +134,7 @@ _More community skills coming soon! Submit a PR to add your skill._
 ### Tools
 
 - **[yusufkaraaslan/Skill_Seekers](https://github.com/yusufkaraaslan/Skill_Seekers)** - Convert documentation websites into Claude Skills
+- **[Gem to Skill Converter](https://volutiontechnology.com/tools/gem-to-skill-converter/)** - Free browser tool (runs client-side, no signup) that turns a Gemini Gem's name, description and instructions into a SKILL.md, single or many via CSV
 
 ## ✏️ Creating Your First Skill
 
