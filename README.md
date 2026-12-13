@@ -128,6 +128,8 @@ Skills for working with complex file formats:
 | **[Expo Skills](https://github.com/expo/skills)** | Official skills by the Expo team for developing Expo apps |
 | **[shadcn/ui](https://ui.shadcn.com/docs/skills)** | Give Claude Code context on shadcn components as well as pattern enforcement |
 | **[get-shit-done](https://github.com/gsd-build/get-shit-done)** | Lightweight meta-prompting, context engineering, and spec-driven development system for Claude Code by TÂCHES |
+**[trustabl-scan](https://github.com/trustabl/agent-reliability-analyzer/tree/main/skills/trustabl-scan)** | Scans AI agent, tool, subagent and MCP server code with 450+ deterministic rules across 9 agent SDKs. The scanner flags reliability and safety gaps including vague tool descriptions, missing timeouts, missing guardrails etc., and its companion skill applies the suggested fixes |
+ **[probe-scan](https://github.com/trustabl/agent-network-access-probe/tree/main/claude-plugin/skills/probe-scan)** | Runs an agent's tool in an isolated sandbox to see what it reaches on the network, creates a least-privilege network allow list, and reports runtime problems including; crashes, missing dependencies or blocked connections |
 
 _More community skills coming soon! Submit a PR to add your skill._
 
