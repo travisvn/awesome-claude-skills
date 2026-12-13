@@ -109,6 +109,11 @@ Skills for working with complex file formats:
   - [Blog post about its development](https://blog.fsck.com/2025/10/23/naming-claude-plugins/)
   - Install from `superpowers-marketplace` plugin
 
+- **[unitxfi/unitx-skills](https://github.com/unitxfi/unitx-skills)** - 6 non-custodial quantitative trading & risk verification skills covering Zero-DSL Python `15bps` strategy verification, Hyperliquid `0x` wallet loss & profit-ratchet shields, Polymarket CLOB V2 Kelly EV scanning, Base `0bps` programmable US stocks, and hedged DeFi net yield
+  - [unitx-plugin](https://github.com/unitxfi/unitx-plugin) - Universal Claude Code, Cursor & Codex plugin with `-85%` token compact `?profile=builder` MCP mode
+  - [unitx-fastbrain](https://github.com/unitxfi/unitx-fastbrain) - Open-source 0-byte-upload Python local verifier & 20-crash torture benchmark (`pip install unitx-fastbrain`)
+  - Installation: `/plugin marketplace add unitxfi/unitx-plugin` or `npx skills add unitxfi/unitx-skills`
+
 
 ### Individual Skills
 
