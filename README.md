@@ -69,6 +69,7 @@ Skills for working with complex file formats:
 
 ### Design & Creative
 
+- **[a1-gallery](https://github.com/a1-gallery/a1-mcp)** - Design references from real websites: measured type scale, spacing and palettes from a hand-curated gallery of 1,100+ live sites
 - **[algorithmic-art](https://github.com/anthropics/skills/tree/main/skills/algorithmic-art)** - Create generative art using p5.js with seeded randomness, flow fields, and particle systems
 - **[canvas-design](https://github.com/anthropics/skills/tree/main/skills/canvas-design)** - Design beautiful visual art in .png and .pdf formats using design philosophies
 - **[slack-gif-creator](https://github.com/anthropics/skills/tree/main/skills/slack-gif-creator)** - Create animated GIFs optimized for Slack's size constraints
