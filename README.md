@@ -131,6 +131,8 @@ Skills for working with complex file formats:
 
 _More community skills coming soon! Submit a PR to add your skill._
 
+- **[kavel-agent-skills](https://github.com/CodeByJJ/kavel-agent-skills)** - Multi-agent SKILL.md pack connecting Claude Code, Cursor, and Codex to Kavel via Streamable HTTP MCP for 4K native-audio AI video and stylized image workflows
+
 ### Tools
 
 - **[yusufkaraaslan/Skill_Seekers](https://github.com/yusufkaraaslan/Skill_Seekers)** - Convert documentation websites into Claude Skills
