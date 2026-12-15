@@ -109,6 +109,10 @@ Skills for working with complex file formats:
   - [Blog post about its development](https://blog.fsck.com/2025/10/23/naming-claude-plugins/)
   - Install from `superpowers-marketplace` plugin
 
+- **[imtiazrayhan/framesfield-library](https://github.com/imtiazrayhan/framesfield-library)** - Open library of 110 copy-paste creative AI `SKILL.md` playbooks (FFmpeg mastering, ComfyUI workflows, ad QA subagents, optical prompting) mirrored from [FramesField](https://framesfield.com)
+  - Companion zero-dependency MCP server & CLI: [framesfield-mcp](https://github.com/imtiazrayhan/framesfield-mcp) (`claude mcp add framesfield -- npx -y framesfield-mcp`)
+  - One-command skill install: `npx -y -p framesfield-mcp framesfield install <slug> --dir .claude/skills`
+
 
 ### Individual Skills
 
