@@ -128,6 +128,7 @@ Skills for working with complex file formats:
 | **[Expo Skills](https://github.com/expo/skills)** | Official skills by the Expo team for developing Expo apps |
 | **[shadcn/ui](https://ui.shadcn.com/docs/skills)** | Give Claude Code context on shadcn components as well as pattern enforcement |
 | **[get-shit-done](https://github.com/gsd-build/get-shit-done)** | Lightweight meta-prompting, context engineering, and spec-driven development system for Claude Code by TÂCHES |
+| **[webfossil](https://github.com/qinghuanandejiangshi/webfossil)** | Zero-dependency Python compiler that turns actions in your daily logged-in Chrome (`--cdp auto`) into deterministic `$0`-token `SKILL.md` bundles & a constant 2-tool MCP server with schema/DOM drift auto-healing |
 
 _More community skills coming soon! Submit a PR to add your skill._
 
