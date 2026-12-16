@@ -12,6 +12,7 @@
 
 > A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows
 
+- **[fonecc/skill-trigger](https://github.com/fonecc/skill-trigger)** - Zero-dependency CLI to lint SKILL.md files, audit progressive-disclosure token budgets, and detect multi-skill trigger collisions
 **Claude Skills** teach Claude how to **perform tasks in a repeatable way**
 
 They are specialized folders containing instructions, scripts, and resources that Claude dynamically discovers and loads when relevant to tasks.
