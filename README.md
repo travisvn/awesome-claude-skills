@@ -129,6 +129,8 @@ Skills for working with complex file formats:
 | **[shadcn/ui](https://ui.shadcn.com/docs/skills)** | Give Claude Code context on shadcn components as well as pattern enforcement |
 | **[get-shit-done](https://github.com/gsd-build/get-shit-done)** | Lightweight meta-prompting, context engineering, and spec-driven development system for Claude Code by TÂCHES |
 
+| **[inkmap](https://github.com/gifts1912/InkMap/tree/main/packages/claude-plugin/skills/inkmap)** | Byte-preserving two-way editable Markdown (`.md` / `.markmap.md`) mind map, visual Mermaid flowchart editor, and clipboard screenshot paste (`<doc>.assets/`) across 9 layouts |
+
 _More community skills coming soon! Submit a PR to add your skill._
 
 ### Tools
