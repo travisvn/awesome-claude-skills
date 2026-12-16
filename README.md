@@ -110,6 +110,8 @@ Skills for working with complex file formats:
   - Install from `superpowers-marketplace` plugin
 
 
+- [SuperDirector Skills](https://github.com/enlightenanimation/superdirector-skills) - 8 Apache-2.0 AI video production skills (Brand DNA, viral hook teardown, 2-column AV scripting, pixel-equal app launch demos, 3D product ads, carousels, UGC + B-roll, and Sound Sheet/10-check byte QC) with deterministic Python CLI validators and a 16-task routing eval harness.
+
 ### Individual Skills
 
 > These will be broken down into categories once there are enough community skills available to list
