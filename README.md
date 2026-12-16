@@ -98,6 +98,10 @@ Skills for working with complex file formats:
 
 ### Collections & Libraries
 
+- **[arc-open-governance/arc-standard-library](https://github.com/arc-open-governance/arc-standard-library)** - 120 portable verification, security, payment/wallet guard, and Open Alignment Value skills (Founding Edition 350) with 8 zero-dependency offline Python verifiers
+  - Install across 30+ harnesses: `npx skills add arc-open-governance/arc-standard-library`
+  - Free zero-auth Ed25519 receipt verification: [arcopengovernance.org/examine](https://arcopengovernance.org/examine)
+
 - **[obra/superpowers](https://github.com/obra/superpowers)** - Core skills library for Claude Code with 20+ battle-tested skills including TDD, debugging, and collaboration patterns
   - Features `/brainstorm`, `/write-plan`, `/execute-plan` commands and skills-search tool
   - [superpowers-skills](https://github.com/obra/superpowers-skills) - Community-editable skills repository
