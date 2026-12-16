@@ -128,6 +128,7 @@ Skills for working with complex file formats:
 | **[Expo Skills](https://github.com/expo/skills)** | Official skills by the Expo team for developing Expo apps |
 | **[shadcn/ui](https://ui.shadcn.com/docs/skills)** | Give Claude Code context on shadcn components as well as pattern enforcement |
 | **[get-shit-done](https://github.com/gsd-build/get-shit-done)** | Lightweight meta-prompting, context engineering, and spec-driven development system for Claude Code by TÂCHES |
+| **[accessibility-audit](https://github.com/Suhas2703/accessibility-audit-skill)** | Audits React, Vue, Svelte, HTML and CSS for WCAG 2.2 AA issues with a zero-dependency static scanner, contrast checker and axe-core runtime scan, then fixes them. |
 
 _More community skills coming soon! Submit a PR to add your skill._
 
