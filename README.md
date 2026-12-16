@@ -128,6 +128,7 @@ Skills for working with complex file formats:
 | **[Expo Skills](https://github.com/expo/skills)** | Official skills by the Expo team for developing Expo apps |
 | **[shadcn/ui](https://ui.shadcn.com/docs/skills)** | Give Claude Code context on shadcn components as well as pattern enforcement |
 | **[get-shit-done](https://github.com/gsd-build/get-shit-done)** | Lightweight meta-prompting, context engineering, and spec-driven development system for Claude Code by TÂCHES |
+| **[Skill Vetting Kit](https://github.com/dcgu2004/skill-vetting-kit)** | Manual backdoor review for AI agent skills before installing: executable/network/credential checks, legitimate-pattern catalog, and an example report. Free/MIT on GitHub; $1 one-click install on Agensi. |
 
 _More community skills coming soon! Submit a PR to add your skill._
 
