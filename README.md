@@ -225,6 +225,7 @@ The easiest way to create a skill is to use the built-in `skill-creator`:
 ### Repositories & Examples
 
 - [anthropics/skills](https://github.com/anthropics/skills) - Official public repository for Skills
+- [AIStoreHub](https://www.aistorehub.in) - Open registry for 13,700+ Claude Skills & MCP servers with pre-install `SKILL.md` security audits (`/security-check`) and 1-click CLI (`pip install aistorehub`).
 - [Claude Cookbooks - Skills](https://github.com/anthropics/claude-cookbooks/tree/main/skills) - Example notebooks and tutorials
 
 ## 📅 Recent Updates
