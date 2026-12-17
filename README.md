@@ -109,6 +109,11 @@ Skills for working with complex file formats:
   - [Blog post about its development](https://blog.fsck.com/2025/10/23/naming-claude-plugins/)
   - Install from `superpowers-marketplace` plugin
 
+- **[openclips/skills](https://github.com/openclips/skills)** - MIT multi-model creative production engine and 9-tool MCP server from OpenClips.ai (by Coinis) for brand-locked video ads, reels, and carousels
+  - 14 forkable Style Packs, offline HyperFrames rendering ($0 local), SQLite FTS5 Brand Memory, and upfront Credit quotes
+  - [OpenClips Skills Hub](https://openclips.ai/skills/) · [Hosted MCP](https://openclips.ai/mcp/) (`https://mcp.openclips.ai`)
+  - Installation: `npx skills add openclips/skills` or `/plugin marketplace add openclips/skills`
+
 
 ### Individual Skills
 
