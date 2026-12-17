@@ -128,6 +128,7 @@ Skills for working with complex file formats:
 | **[Expo Skills](https://github.com/expo/skills)** | Official skills by the Expo team for developing Expo apps |
 | **[shadcn/ui](https://ui.shadcn.com/docs/skills)** | Give Claude Code context on shadcn components as well as pattern enforcement |
 | **[get-shit-done](https://github.com/gsd-build/get-shit-done)** | Lightweight meta-prompting, context engineering, and spec-driven development system for Claude Code by TÂCHES |
+| **[open-stanley](https://github.com/Harmix/open-stanley)** | Open-source AI head of content: drafts LinkedIn and X posts in your voice from your own meetings and notes, checks each draft before you post, and runs the daily routine as scheduled tasks |
 
 _More community skills coming soon! Submit a PR to add your skill._
 
