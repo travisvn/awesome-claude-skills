@@ -130,6 +130,7 @@ Skills for working with complex file formats:
 | **[get-shit-done](https://github.com/gsd-build/get-shit-done)** | Lightweight meta-prompting, context engineering, and spec-driven development system for Claude Code by TÂCHES |
 
 _More community skills coming soon! Submit a PR to add your skill._
+- **[diting](https://github.com/yinnho/diting)** - Single-binary Rust + V8 web & information engine skill (`SKILL.md`, zero Chromium): JS-rendered Markdown fetch, 21-engine meta-search, screenshots, stateful form/login sessions, Firecrawl v1/v2 API, and built-in 15-tool MCP stdio (`npx skills add yinnho/diting`)
 
 ### Tools
 
