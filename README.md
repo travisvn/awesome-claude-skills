@@ -128,6 +128,7 @@ Skills for working with complex file formats:
 | **[Expo Skills](https://github.com/expo/skills)** | Official skills by the Expo team for developing Expo apps |
 | **[shadcn/ui](https://ui.shadcn.com/docs/skills)** | Give Claude Code context on shadcn components as well as pattern enforcement |
 | **[get-shit-done](https://github.com/gsd-build/get-shit-done)** | Lightweight meta-prompting, context engineering, and spec-driven development system for Claude Code by TÂCHES |
+| **[ClickHouse Loom](https://github.com/ClickHouse/loom)** | Self-hosted context plane for coding agents with Claude Code skills and MCP server linking shared memory, code index, and docs with staleness tracking |
 
 _More community skills coming soon! Submit a PR to add your skill._
 
