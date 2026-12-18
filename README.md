@@ -129,7 +129,7 @@ Skills for working with complex file formats:
 | **[shadcn/ui](https://ui.shadcn.com/docs/skills)** | Give Claude Code context on shadcn components as well as pattern enforcement |
 | **[get-shit-done](https://github.com/gsd-build/get-shit-done)** | Lightweight meta-prompting, context engineering, and spec-driven development system for Claude Code by TÂCHES |
 
-| **[noterecall](https://github.com/gifts1912/NoteRecall/tree/main/packages/claude-plugin/skills/noterecall)** | Local-first personal notes, memo & second-brain skill (`~/NoteRecall`) with confirm-before-filing Inbox staging, per-item TODO progress tracking, and character-verified date-cited Q&A |
+| **[noterecall](https://github.com/gifts1912/ai-notes-memo-todo-agent-task-manager-notehandoff/tree/main/packages/claude-plugin/skills/noterecall)** | NoteHandoff: local-first personal notes skill. Saves notes as Markdown on your machine, suggests where to file each one before it is saved, and answers questions from your notes by quoting them and naming the source note and date |
 
 _More community skills coming soon! Submit a PR to add your skill._
 
