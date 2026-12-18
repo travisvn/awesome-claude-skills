@@ -128,6 +128,7 @@ Skills for working with complex file formats:
 | **[Expo Skills](https://github.com/expo/skills)** | Official skills by the Expo team for developing Expo apps |
 | **[shadcn/ui](https://ui.shadcn.com/docs/skills)** | Give Claude Code context on shadcn components as well as pattern enforcement |
 | **[get-shit-done](https://github.com/gsd-build/get-shit-done)** | Lightweight meta-prompting, context engineering, and spec-driven development system for Claude Code by TÂCHES |
+| **[filmmaking-skills](https://github.com/Frankhoubre/filmmaking-skills)** | Anti-AI-slop filmmaking and cinematography skills for AI video (camera-first directing, spatial blocking, technical shot breakdowns, and Muse Video 2) by filmmaker Frank Houbre |
 
 _More community skills coming soon! Submit a PR to add your skill._
 
