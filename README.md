@@ -134,6 +134,7 @@ _More community skills coming soon! Submit a PR to add your skill._
 ### Tools
 
 - **[yusufkaraaslan/Skill_Seekers](https://github.com/yusufkaraaslan/Skill_Seekers)** - Convert documentation websites into Claude Skills
+- **[wbw20000/gold-vm-manager](https://github.com/wbw20000/gold-vm-manager)** - Run Claude Code and its skills inside isolated Apple Silicon VMs with their own proxy exits — free open-source base for Mac/Windows, plus a $29 sub-agent pack for one-line job dispatch
 
 ## ✏️ Creating Your First Skill
 
