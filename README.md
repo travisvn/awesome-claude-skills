@@ -13,6 +13,7 @@
 > A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows
 
 **Claude Skills** teach Claude how to **perform tasks in a repeatable way**
+| **[claude-cert-prep-skill](https://github.com/jackgaven-ai/claude-cert-prep-skill)** | Study planner, domain-weight coach, and scenario-question trainer for Anthropic Claude certifications (CCAR-F, CCAR-P, CCDV-F, CCAO-F) |
 
 They are specialized folders containing instructions, scripts, and resources that Claude dynamically discovers and loads when relevant to tasks.
 
