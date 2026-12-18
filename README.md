@@ -128,6 +128,7 @@ Skills for working with complex file formats:
 | **[Expo Skills](https://github.com/expo/skills)** | Official skills by the Expo team for developing Expo apps |
 | **[shadcn/ui](https://ui.shadcn.com/docs/skills)** | Give Claude Code context on shadcn components as well as pattern enforcement |
 | **[get-shit-done](https://github.com/gsd-build/get-shit-done)** | Lightweight meta-prompting, context engineering, and spec-driven development system for Claude Code by TÂCHES |
+| **[kling-4-5-anime-skill](https://github.com/apimodels/kling-4-5-anime-skill)** | 2D anime & B&W manga-to-anime director skill for Kling 4.5: 10-term Japanese 12fps on-twos sakuga dictionary, flat Sanmenzu turnaround lock, 52K JSON beats & zero-dependency Python runner |
 
 _More community skills coming soon! Submit a PR to add your skill._
 
