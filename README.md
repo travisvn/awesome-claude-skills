@@ -109,6 +109,15 @@ Skills for working with complex file formats:
   - [Blog post about its development](https://blog.fsck.com/2025/10/23/naming-claude-plugins/)
   - Install from `superpowers-marketplace` plugin
 
+- **[Aturio/pasal-id-mcp](https://github.com/Aturio/pasal-id-mcp)** - Legal research skills and hosted OAuth 2.1 MCP server for Indonesian legislation (200,000+ regulations) and Constitutional Court decisions
+  - Includes skills for statutory search, citation verification, legal-force/amendment tracking, and MK ruling discovery
+  - Official MCP Registry: `io.github.Aturio/pasal-id-mcp` · Listed in [Claude Directory](https://claude.ai/directory/pasal-id)
+  - Installation: `/plugin marketplace add Aturio/pasal-id-mcp`
+
+- **[Aturio/aturio-readers](https://github.com/Aturio/aturio-readers)** - Four jurisdiction-specific legal research skill collections and hosted OAuth 2.1 MCP servers for Singapore (`laws.sg`), Malaysia (`mylaw.my`), Brunei (`bruneilaws.com`), and Sri Lanka (`srilaws.com`)
+  - Includes skills for statutory lookup, citation verification, amendment tracking, and judgment search linked to official government sources
+  - Installation: `/plugin marketplace add Aturio/aturio-readers`
+
 
 ### Individual Skills
 
