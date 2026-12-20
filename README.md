@@ -1,8 +1,8 @@
-
- 
- 
- 
- 
+<p align="center">
+  <a href="https://github.com/travisvn/awesome-claude-skills">
+    <img alt="Awesome Claude Skills" src="https://pc0o4oduww.ufs.sh/f/crfz5GypRfo0lI4924gMSJKLY6297aVP0zZpilXBvqTbDyrs"/>
+  </a>
+</p>
 
 # Awesome Claude Skills
 
@@ -37,24 +37,24 @@ This design allows multiple Skills to remain available without overwhelming Clau
 
 ### Claude Code CLI
 
-\`\`\`bash
+```bash
 # Install skills from marketplace
 /plugin marketplace add anthropics/skills
 
 # Or install from local directory
 /plugin add /path/to/skill-directory
-\`\`\`
+```
 
 ### Claude API
 
-Skills are accessible via the \`/v1/skills\` API endpoint. See the [Skills API documentation](https://platform.claude.com/docs/en/api/beta/skills) for detailed integration examples.
+Skills are accessible via the `/v1/skills` API endpoint. See the [Skills API documentation](https://platform.claude.com/docs/en/api/beta/skills) for detailed integration examples.
 
-\`\`\`python
+```python
 import anthropic
 
 client = anthropic.Client(api_key="your-api-key")
 # See API docs for full implementation details
-\`\`\`
+```
 
 ## 🎯 Official Skills
 
@@ -99,21 +99,22 @@ Skills for working with complex file formats:
 ### Collections & Libraries
 
 - **[obra/superpowers](https://github.com/obra/superpowers)** - Core skills library for Claude Code with 20+ battle-tested skills including TDD, debugging, and collaboration patterns
- - Features \`/brainstorm\`, \`/write-plan\`, \`/execute-plan\` commands and skills-search tool
- - [superpowers-skills](https://github.com/obra/superpowers-skills) - Community-editable skills repository
- - [Blog: Superpowers](https://blog.fsck.com/2025/10/09/superpowers/) - Author's overview by Jesse Vincent
- - Installation: \`/plugin marketplace add obra/superpowers-marketplace\`
+  - Features `/brainstorm`, `/write-plan`, `/execute-plan` commands and skills-search tool
+  - [superpowers-skills](https://github.com/obra/superpowers-skills) - Community-editable skills repository
+  - [Blog: Superpowers](https://blog.fsck.com/2025/10/09/superpowers/) - Author's overview by Jesse Vincent
+  - Installation: `/plugin marketplace add obra/superpowers-marketplace`
  
-- **[obra/superpowers-lab](https://github.com/obra/superpowers-lab)** - Experimental skills for \`Claude Code Superpowers\` (see above)
- - Uses new techniques that are still being refined and tested (i.e. skills here may change over time)
- - [Blog post about its development](https://blog.fsck.com/2025/10/23/naming-claude-plugins/)
- - Install from \`superpowers-marketplace\` plugin
+- **[obra/superpowers-lab](https://github.com/obra/superpowers-lab)** - Experimental skills for `Claude Code Superpowers` (see above)
+  - Uses new techniques that are still being refined and tested (i.e. skills here may change over time)
+  - [Blog post about its development](https://blog.fsck.com/2025/10/23/naming-claude-plugins/)
+  - Install from `superpowers-marketplace` plugin
+
 
 - **[Dipeshpal/shipyard](https://github.com/Dipeshpal/shipyard)** - Marketplace of general-purpose Agent Skills for software delivery
  - task-planner: plan-first workflow from requirement to verified, documented code with one plan approval
  - browser-control: drive a copy of your own Chrome/Edge/Brave/Firefox profile through one CLI on Playwright
  - agent-memory: a memory the agent writes and searches itself, kept in plain Markdown
- - Installation: \`/plugin marketplace add Dipeshpal/shipyard\`
+ - Installation: `/plugin marketplace add Dipeshpal/shipyard`
 
 ### Individual Skills
 
@@ -142,12 +143,12 @@ _More community skills coming soon! Submit a PR to add your skill._
 
 ## ✏️ Creating Your First Skill
 
- 
- Step-by-Step Guide 
+<details>
+<summary><strong>Step-by-Step Guide</strong></summary>
 
 ### Method 1: Use skill-creator (Recommended)
 
-The easiest way to create a skill is to use the built-in \`skill-creator\`:
+The easiest way to create a skill is to use the built-in `skill-creator`:
 
 1. Enable the skill-creator skill in Claude
 2. Ask Claude: "Use the skill-creator to help me build a skill for [your task]"
@@ -158,49 +159,49 @@ The easiest way to create a skill is to use the built-in \`skill-creator\`:
 
 1. **Create folder structure**:
 
- \`\`\`
- my-skill/
- ├── SKILL.md # Main skill file with frontmatter
- ├── scripts/ # Optional executable scripts
- │ └── helper.py
- └── resources/ # Optional supporting files
- └── template.json
- \`\`\`
+   ```
+   my-skill/
+   ├── SKILL.md          # Main skill file with frontmatter
+   ├── scripts/          # Optional executable scripts
+   │   └── helper.py
+   └── resources/        # Optional supporting files
+       └── template.json
+   ```
 
 2. **Create SKILL.md with frontmatter**:
 
- \`\`\`yaml
- ---
- name: my-skill
- description: Brief description for skill discovery (keep concise)
- ---
+   ```yaml
+   ---
+   name: my-skill
+   description: Brief description for skill discovery (keep concise)
+   ---
 
- # Detailed Instructions
+   # Detailed Instructions
 
- Claude will read these instructions when the skill is activated.
+   Claude will read these instructions when the skill is activated.
 
- ## Usage
- Explain how to use this skill...
+   ## Usage
+   Explain how to use this skill...
 
- ## Examples
- Provide clear examples...
- \`\`\`
+   ## Examples
+   Provide clear examples...
+   ```
 
 3. **Add executable scripts** (optional):
 
- - Python, JavaScript, or other scripts Claude can execute
- - Reference them in your SKILL.md instructions
+   - Python, JavaScript, or other scripts Claude can execute
+   - Reference them in your SKILL.md instructions
 
 4. **Test locally**:
 
- - Install the skill in Claude Code or Claude Desktop
- - Test with relevant tasks
- - Iterate and refine
+   - Install the skill in Claude Code or Claude Desktop
+   - Test with relevant tasks
+   - Iterate and refine
 
 5. **Share**:
- - Publish to GitHub
- - Submit to this awesome list via PR
- - Share with your team via git repos or internal distribution
+   - Publish to GitHub
+   - Submit to this awesome list via PR
+   - Share with your team via git repos or internal distribution
 
 ### Best Practices
 
@@ -211,7 +212,7 @@ The easiest way to create a skill is to use the built-in \`skill-creator\`:
 - **Document dependencies** - List any prerequisites or required packages
 - **Test thoroughly** - Verify your skill works across different scenarios
 
- 
+</details>
 
 ## 📚 Official Documentation & Resources
 
@@ -225,7 +226,7 @@ The easiest way to create a skill is to use the built-in \`skill-creator\`:
 - [Claude Skills Announcement](https://www.anthropic.com/news/skills) - Official announcement from Anthropic
 - [Equipping Agents with Skills](https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills) - Engineering deep dive on Agent Skills
 - [Claude Developer Platform](https://docs.claude.com/) - Official documentation
-- [Skills API Endpoint](https://platform.claude.com/docs/en/api/beta/skills) - \`/v1/skills\` API documentation
+- [Skills API Endpoint](https://platform.claude.com/docs/en/api/beta/skills) - `/v1/skills` API documentation
 
 ### Repositories & Examples
 
@@ -267,25 +268,25 @@ The easiest way to create a skill is to use the built-in \`skill-creator\`:
 
 ### Skills vs MCP (Model Context Protocol)
 
-| Feature | Skills | MCP |
+| Feature              | Skills                                        | MCP                               |
 | -------------------- | --------------------------------------------- | --------------------------------- |
-| **Purpose** | Task-specific expertise and workflows | External data/API integration |
-| **Portability** | Same format everywhere (Claude.ai, Code, API) | Requires server configuration |
-| **Code Execution** | Can include executable scripts | Provides tools/resources |
-| **Token Efficiency** | 30-50 tokens until loaded | Varies by implementation |
-| **Best For** | Repeatable tasks, document workflows | Database access, API integrations |
+| **Purpose**          | Task-specific expertise and workflows         | External data/API integration     |
+| **Portability**      | Same format everywhere (Claude.ai, Code, API) | Requires server configuration     |
+| **Code Execution**   | Can include executable scripts                | Provides tools/resources          |
+| **Token Efficiency** | 30-50 tokens until loaded                     | Varies by implementation          |
+| **Best For**         | Repeatable tasks, document workflows          | Database access, API integrations |
 
-**Use Together**: Skills can create MCP servers! The \`mcp-builder\` skill helps build high-quality MCP integrations.
+**Use Together**: Skills can create MCP servers! The `mcp-builder` skill helps build high-quality MCP integrations.
 
 #### Skills vs System Prompts
 
-| Feature | Skills | System Prompts |
+| Feature           | Skills                                              | System Prompts                    |
 | ----------------- | --------------------------------------------------- | --------------------------------- |
-| **Structure** | Folder with YAML frontmatter, instructions, scripts | Plain text instructions |
-| **Reusability** | Version-controlled, shareable, composable | Copy-paste, conversation-specific |
-| **Loading** | On-demand (only when relevant) | Always in context |
-| **Maintenance** | Centralized updates | Manual updates per conversation |
-| **Composability** | Multiple skills stack automatically | Manual combination |
+| **Structure**     | Folder with YAML frontmatter, instructions, scripts | Plain text instructions           |
+| **Reusability**   | Version-controlled, shareable, composable           | Copy-paste, conversation-specific |
+| **Loading**       | On-demand (only when relevant)                      | Always in context                 |
+| **Maintenance**   | Centralized updates                                 | Manual updates per conversation   |
+| **Composability** | Multiple skills stack automatically                 | Manual combination                |
 
 ## 📖 Tutorials & Guides
 
@@ -298,14 +299,14 @@ The easiest way to create a skill is to use the built-in \`skill-creator\`:
 
 _Video tutorials coming soon! Have a good video about Claude Skills? Submit a PR!_
 
- 
- Example topics we'd love to see 
+<details>
+<summary>Example topics we'd love to see</summary>
 
 - Getting started with Claude Skills
 - Building your first custom skill
 - Skills vs MCP comparison
 - Enterprise deployment strategies
- 
+</details>
 
 ## 📰 Articles & Blog Posts
 
@@ -316,8 +317,8 @@ _Video tutorials coming soon! Have a good video about Claude Skills? Submit a PR
 
 ⚠️ **Important**: Skills can execute arbitrary code in Claude's environment. Only install skills from trusted sources.
 
- 
- Security Guidelines & Best Practices 
+<details>
+<summary><strong>Security Guidelines & Best Practices</strong></summary>
 
 ### Vetting Skills
 
@@ -349,23 +350,23 @@ _Video tutorials coming soon! Have a good video about Claude Skills? Submit a PR
 - Establish clear policies for skill vetting and approval
 - Monitor skill usage and performance
 
- 
+</details>
 
 ## 🛠️ Troubleshooting
 
- 
- Known Issues & Common Problems 
+<details>
+<summary><strong>Known Issues & Common Problems</strong></summary>
 
 ### Known Issues
 
 - **Linux path bug (Oct 18, 2025)**: Agent SDK uses hardcoded macOS paths instead of environment home directory
 
- - [Issue #268](https://github.com/anthropics/claude-agent-sdk-python/issues/268)
- - Workaround: Manually specify skill paths
+  - [Issue #268](https://github.com/anthropics/claude-agent-sdk-python/issues/268)
+  - Workaround: Manually specify skill paths
 
 - **Enterprise distribution**: No centralized admin management yet for custom skills on claude.ai
- - Use git repositories for team distribution
- - API integration provides more control
+  - Use git repositories for team distribution
+  - API integration provides more control
 
 ### Common Problems
 
@@ -378,7 +379,7 @@ _Video tutorials coming soon! Have a good video about Claude Skills? Submit a PR
 **Skills not loading/activating**
 
 - Verify SKILL.md has proper YAML frontmatter format
-- Check that \`name\` and \`description\` fields are present
+- Check that `name` and `description` fields are present
 - Ensure file structure matches expected format
 
 **Permission errors**
@@ -399,12 +400,12 @@ _Video tutorials coming soon! Have a good video about Claude Skills? Submit a PR
 - [Claude Documentation](https://docs.claude.com/)
 - [Community Discussions](https://github.com/anthropics/skills/discussions)
 
- 
+</details>
 
 ## ❓ FAQ
 
- 
- Common Questions 
+<details>
+<summary><strong>Common Questions</strong></summary>
 
 **Q: How much do skills impact token usage?**
 
@@ -437,7 +438,7 @@ A: Claude scans all available skills' frontmatter (name and description), evalua
 
 **Q: Can I use Skills and MCP together?**
 
-A: Absolutely! They complement each other. Use Skills for task-specific workflows and MCP for external data/API integration. The \`mcp-builder\` skill can even help you build MCP servers.
+A: Absolutely! They complement each other. Use Skills for task-specific workflows and MCP for external data/API integration. The `mcp-builder` skill can even help you build MCP servers.
 
 **Q: Are there any costs beyond my Claude subscription?**
 
@@ -451,9 +452,8 @@ A: Currently, there is no official marketplace for paid skills. Anthropic has me
 
 A: For skills from git repositories, pull the latest changes. For manually installed skills, replace the skill folder with the updated version. Always test updates in a non-production environment first.
 
- 
+</details>
 
 ## 🤝 Contributing
 
 Contributions welcome! See [contribution guidelines](CONTRIBUTING.md) for details. To add a skill or resource: fork, add to appropriate section, submit PR.
-
