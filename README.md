@@ -451,3 +451,5 @@ A: For skills from git repositories, pull the latest changes. For manually insta
 ## 🤝 Contributing
 
 Contributions welcome! See [contribution guidelines](CONTRIBUTING.md) for details. To add a skill or resource: fork, add to appropriate section, submit PR.
+
+- [RedesignPDF](https://redesignpdf.com/remove-shadows-from-scanned-pdf) - AI PDF visual editor to clean up scanned PDFs, remove dark shadows, and restyle document layouts online.
