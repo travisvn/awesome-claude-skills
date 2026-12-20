@@ -108,7 +108,7 @@ Skills for working with complex file formats:
   - Uses new techniques that are still being refined and tested (i.e. skills here may change over time)
   - [Blog post about its development](https://blog.fsck.com/2025/10/23/naming-claude-plugins/)
   - Install from `superpowers-marketplace` plugin
-
+- **[heyalgo-plugin](https://github.com/algominds-ai/heyalgo-plugin)** - Five B2B GTM and outbound sales skills (`first-buyer-pack`, `find-buyers`, `build-campaign`, `triage-inbox`, `phone-and-voice`) backed by the Official Claude Directory connector (`ai.heyalgo/mcp`).
 
 ### Individual Skills
 
