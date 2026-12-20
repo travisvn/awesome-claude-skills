@@ -130,6 +130,7 @@ Skills for working with complex file formats:
 | **[get-shit-done](https://github.com/gsd-build/get-shit-done)** | Lightweight meta-prompting, context engineering, and spec-driven development system for Claude Code by TÂCHES |
 
 _More community skills coming soon! Submit a PR to add your skill._
+- [XO English Corpus Skill](https://github.com/xoenglish/xoenglish-mcp/tree/main/skills/xoenglish) - Query 4.84M+ real timestamped English sentences across TV shows, movies, TED talks, and classic books with 4-register diagnostics and pronoun-slot matching.
 
 ### Tools
 
