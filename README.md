@@ -128,6 +128,7 @@ Skills for working with complex file formats:
 | **[Expo Skills](https://github.com/expo/skills)** | Official skills by the Expo team for developing Expo apps |
 | **[shadcn/ui](https://ui.shadcn.com/docs/skills)** | Give Claude Code context on shadcn components as well as pattern enforcement |
 | **[get-shit-done](https://github.com/gsd-build/get-shit-done)** | Lightweight meta-prompting, context engineering, and spec-driven development system for Claude Code by TÂCHES |
+| **[posttab-mcp](https://github.com/posttab/posttab-mcp)** | Local-first social media MCP server (22 tools) & 4 modular Agent Skills for publishing, scheduling, social listening, and analytics across 11 platforms via real browser tabs with zero API keys |
 
 _More community skills coming soon! Submit a PR to add your skill._
 
