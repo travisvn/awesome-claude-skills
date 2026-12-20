@@ -110,10 +110,10 @@ Skills for working with complex file formats:
   - Install from `superpowers-marketplace` plugin
 
 
-- **[Dipeshpal/shipyard](https://github.com/Dipeshpal/shipyard)** - Marketplace of general-purpose Agent Skills for software delivery
- - task-planner: plan-first workflow from requirement to verified, documented code with one plan approval
- - browser-control: drive a copy of your own Chrome/Edge/Brave/Firefox profile through one CLI on Playwright
- - agent-memory: a memory the agent writes and searches itself, kept in plain Markdown
+- **[Dipeshpal/shipyard](https://github.com/Dipeshpal/shipyard)** - Agent skills for software delivery that work in Claude Code, Codex and any agent that reads SKILL.md
+ - shipyard-task-planner: plan-first workflow from requirement to verified, documented code with one plan approval
+ - shipyard-browser-control: drive a copy of your own Chrome/Edge/Brave/Firefox profile through one CLI on Playwright
+ - shipyard-memories: a memory the agent writes and searches itself, kept in plain Markdown
  - Installation: `/plugin marketplace add Dipeshpal/shipyard`
 
 ### Individual Skills
