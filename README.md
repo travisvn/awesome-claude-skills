@@ -131,6 +131,7 @@ Skills for working with complex file formats:
 
 _More community skills coming soon! Submit a PR to add your skill._
 
+- [yurzashchitasvo-skill](https://github.com/yurzashchitasvo/yurzashchitasvo-skill) - Structured, source-cited legal reference skill on Russian military and veterans' social-protection law (medical boards, compensation, pensions, housing, benefits; Apache-2.0).
 ### Tools
 
 - **[yusufkaraaslan/Skill_Seekers](https://github.com/yusufkaraaslan/Skill_Seekers)** - Convert documentation websites into Claude Skills
