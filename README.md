@@ -451,3 +451,9 @@ A: For skills from git repositories, pull the latest changes. For manually insta
 ## 🤝 Contributing
 
 Contributions welcome! See [contribution guidelines](CONTRIBUTING.md) for details. To add a skill or resource: fork, add to appropriate section, submit PR.
+- [reelpack](https://github.com/chaladshop/reelpack) - Local-first FFmpeg short-video packager (0.5s cover, `-16 LUFS`, 16-frame QA strip) CLI, Agent Skill & stdio MCP server.
+- [llm-budget-guard](https://github.com/chaladshop/llm-budget-guard) - Fail-closed LLM spend guard & free-tier endpoint tester CLI, Agent Skill & stdio MCP server.
+- [mcp-doctor](https://github.com/chaladshop/mcp-doctor) - Zero-dependency stdio MCP latency benchmarker, tool schema validator & repo readiness auditor.
+- [prompt-diff](https://github.com/chaladshop/prompt-diff) - Deterministic prompt regression tester, monthly USD token-cost diff & CI gate.
+- [llms-txt-gen](https://github.com/chaladshop/llms-txt-gen) - One-command `llms.txt` generator, validator & 0-100 AEO readiness auditor.
+- [context-diet](https://github.com/chaladshop/context-diet) - Repo token-budget analyzer & `.claudeignore`/`.cursorignore` optimizer.
