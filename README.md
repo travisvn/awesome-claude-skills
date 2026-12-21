@@ -72,6 +72,7 @@ Skills for working with complex file formats:
 - **[algorithmic-art](https://github.com/anthropics/skills/tree/main/skills/algorithmic-art)** - Create generative art using p5.js with seeded randomness, flow fields, and particle systems
 - **[canvas-design](https://github.com/anthropics/skills/tree/main/skills/canvas-design)** - Design beautiful visual art in .png and .pdf formats using design philosophies
 - **[slack-gif-creator](https://github.com/anthropics/skills/tree/main/skills/slack-gif-creator)** - Create animated GIFs optimized for Slack's size constraints
+- **[tryh3](https://github.com/lilike/tryh3-skill)** - Create viral AI videos from 100+ meme, dance, and transformation templates or generate MiniMax H3 & Seedance clips via the TryH3 remote MCP server (`https://tryh3.com/mcp`)
 
 ### Development
 
