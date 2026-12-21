@@ -128,6 +128,7 @@ Skills for working with complex file formats:
 | **[Expo Skills](https://github.com/expo/skills)** | Official skills by the Expo team for developing Expo apps |
 | **[shadcn/ui](https://ui.shadcn.com/docs/skills)** | Give Claude Code context on shadcn components as well as pattern enforcement |
 | **[get-shit-done](https://github.com/gsd-build/get-shit-done)** | Lightweight meta-prompting, context engineering, and spec-driven development system for Claude Code by TÂCHES |
+| **[evolution-concept-skill](https://github.com/wladlenvk-crypto/evolution-concept-skill)** | Full access to the book "Concept of Development: A Non-Trivial View on Evolution" (RU+EN, CC BY 4.0): search, cite, and answer questions grounded in the text |
 
 _More community skills coming soon! Submit a PR to add your skill._
 
