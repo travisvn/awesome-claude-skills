@@ -128,6 +128,7 @@ Skills for working with complex file formats:
 | **[Expo Skills](https://github.com/expo/skills)** | Official skills by the Expo team for developing Expo apps |
 | **[shadcn/ui](https://ui.shadcn.com/docs/skills)** | Give Claude Code context on shadcn components as well as pattern enforcement |
 | **[get-shit-done](https://github.com/gsd-build/get-shit-done)** | Lightweight meta-prompting, context engineering, and spec-driven development system for Claude Code by TÂCHES |
+| **[LoopPilot](https://github.com/tutict/LoopPilot)** | Zero-runtime Markdown execution-control skill for multi-step agent workflows with root-cause diagnosis, verification-before-completion gates, architecture ADR tracking, and optional Full Loop governance |
 
 _More community skills coming soon! Submit a PR to add your skill._
 
