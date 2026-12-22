@@ -108,7 +108,8 @@ Skills for working with complex file formats:
   - Uses new techniques that are still being refined and tested (i.e. skills here may change over time)
   - [Blog post about its development](https://blog.fsck.com/2025/10/23/naming-claude-plugins/)
   - Install from `superpowers-marketplace` plugin
-
+- **[spira-lab/skills](https://github.com/spira-lab/skills)** - 25 Agent Skills for AI video and social content with the Spira CLI: avatar/talking-head videos, video cloning, image and video generation, and publishing to X/TikTok/LinkedIn/YouTube/Instagram
+  - Installation: `/plugin marketplace add spira-lab/skills`
 
 ### Individual Skills
 
