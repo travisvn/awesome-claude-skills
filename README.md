@@ -114,6 +114,10 @@ Skills for working with complex file formats:
   - Install with `npx skills add tencent/admuse`; works with Claude Code, Codex, and other skill-compatible agents
   - Ships 123 samples distilled from winning ads, 119 personas, 10 skills, 80+ effects; tech report on arXiv (2612.28881), video model weights on Hugging Face
 
+- **[Tencent/Admuse](https://github.com/Tencent/Admuse)** - Tencent's open-source ad-creation skill pack: give your agent a product photo and it produces a high-performing ad video plus an editable project
+  - Install with `npx skills add tencent/admuse`; works with Claude Code, Codex, and other skill-compatible agents
+  - Ships 123 samples distilled from winning ads, 119 personas, 10 skills, 80+ effects; tech report on arXiv (2612.28881), video model weights on Hugging Face
+
 ### Individual Skills
 
 > These will be broken down into categories once there are enough community skills available to list
