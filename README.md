@@ -128,6 +128,7 @@ Skills for working with complex file formats:
 | **[Expo Skills](https://github.com/expo/skills)** | Official skills by the Expo team for developing Expo apps |
 | **[shadcn/ui](https://ui.shadcn.com/docs/skills)** | Give Claude Code context on shadcn components as well as pattern enforcement |
 | **[get-shit-done](https://github.com/gsd-build/get-shit-done)** | Lightweight meta-prompting, context engineering, and spec-driven development system for Claude Code by TÂCHES |
+| **[xianshe-earn](https://github.com/515151580-afk/xianshe-earn-skill)** | Zero-dependency Claude Skill and Node.js stdio MCP server for GPU/CPU telemetry, 85°C thermal safety monitoring, and monetizing idle NVIDIA/AMD GPUs, Apple Silicon Macs, and Linux servers via Xianshe AI compute network |
 
 _More community skills coming soon! Submit a PR to add your skill._
 
