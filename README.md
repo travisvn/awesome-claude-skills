@@ -134,6 +134,7 @@ _More community skills coming soon! Submit a PR to add your skill._
 ### Tools
 
 - **[yusufkaraaslan/Skill_Seekers](https://github.com/yusufkaraaslan/Skill_Seekers)** - Convert documentation websites into Claude Skills
+- **[jaychouya/Session2Skill](https://github.com/jaychouya/Session2Skill)** - Zero-dependency procedural memory engine (CLI + 6-tool stdio MCP) that distills Claude Code & Cursor (`state.vscdb`) debugging sessions into deduplicated, secret-redacted `SKILL.md` playbooks with a CI prompt-injection gate
 
 ## ✏️ Creating Your First Skill
 
