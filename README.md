@@ -129,6 +129,8 @@ Skills for working with complex file formats:
 | **[shadcn/ui](https://ui.shadcn.com/docs/skills)** | Give Claude Code context on shadcn components as well as pattern enforcement |
 | **[get-shit-done](https://github.com/gsd-build/get-shit-done)** | Lightweight meta-prompting, context engineering, and spec-driven development system for Claude Code by TÂCHES |
 
+| **[local-code-mcp](https://github.com/MichaelRybachenko/local-code-mcp)** | Single-file, 100% local \SKILL.md\ that teaches coding agents to build an AST/symbol Code MCP server and shared local Telemetry Dashboard, cutting input/output tokens by 60–90% with zero cloud dependencies |
+
 _More community skills coming soon! Submit a PR to add your skill._
 
 ### Tools
