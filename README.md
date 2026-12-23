@@ -110,6 +110,10 @@ Skills for working with complex file formats:
   - Install from `superpowers-marketplace` plugin
 
 
+- **[a1lane/a1lane-mcp](https://github.com/a1lane/a1lane-mcp)** - Seven installable social publishing workflow skills + official Claude Code plugin and hosted Streamable HTTP MCP server (`https://a1lane.ai/mcp/v1`) for scheduling, client approvals, and post-publish delivery receipts across 12 platforms, plus 6 community connectors
+  - Skills: `draft-and-approve-posts`, `schedule-posts-and-content-calendar`, `cross-post-videos`, `check-if-posts-went-live`, `client-approval-for-agencies`, `connect-social-accounts`, `post-analytics-and-failed-posts`
+  - Docs: [A1 Lane MCP](https://a1lane.ai/mcp) · [Reference](https://docs.a1lane.ai/mcp/overview)
+
 ### Individual Skills
 
 > These will be broken down into categories once there are enough community skills available to list
