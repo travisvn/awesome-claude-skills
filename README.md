@@ -98,6 +98,7 @@ Skills for working with complex file formats:
 
 ### Collections & Libraries
 
+- [ChargebackDesk Stripe Dispute Skills](https://github.com/dheerajitbhu/chargebackdesk-plugin) - 3 workflow skills (`check-disputes`, `gather-dispute-evidence`, `respond-to-dispute`) paired with ChargebackDesk's hosted remote MCP server (`https://app.thechargebackdesk.com/mcp`) for Stripe chargebacks and disputes.
 - **[obra/superpowers](https://github.com/obra/superpowers)** - Core skills library for Claude Code with 20+ battle-tested skills including TDD, debugging, and collaboration patterns
   - Features `/brainstorm`, `/write-plan`, `/execute-plan` commands and skills-search tool
   - [superpowers-skills](https://github.com/obra/superpowers-skills) - Community-editable skills repository
