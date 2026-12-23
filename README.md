@@ -110,6 +110,8 @@ Skills for working with complex file formats:
   - Install from `superpowers-marketplace` plugin
 
 
+- **[witg-labs/little-brother](https://github.com/witg-labs/little-brother)** - Personal AI operating system template with nine public skills (verification gates, record provenance, PR state checks, inbox triage, scheduling, bulk delete gate) written backward from real failures
+
 ### Individual Skills
 
 > These will be broken down into categories once there are enough community skills available to list
