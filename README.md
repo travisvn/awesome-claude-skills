@@ -128,6 +128,7 @@ Skills for working with complex file formats:
 | **[Expo Skills](https://github.com/expo/skills)** | Official skills by the Expo team for developing Expo apps |
 | **[shadcn/ui](https://ui.shadcn.com/docs/skills)** | Give Claude Code context on shadcn components as well as pattern enforcement |
 | **[get-shit-done](https://github.com/gsd-build/get-shit-done)** | Lightweight meta-prompting, context engineering, and spec-driven development system for Claude Code by TÂCHES |
+| **[memhole](https://github.com/nanafy/memhole)** | Local SQLite memory plugin and skill suite (`/memhole:checkpoint`, `/memhole:repeats`, `/memhole:save`, `/memhole:private`, `/memhole:setup`) that searches raw dated chats across Claude Code, Codex, Antigravity, Hermes, pi, and opencode (97.4% on LongMemEval-S) and drafts skills/rules from repeated prompts |
 
 _More community skills coming soon! Submit a PR to add your skill._
 
