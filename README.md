@@ -134,6 +134,7 @@ _More community skills coming soon! Submit a PR to add your skill._
 ### Tools
 
 - **[yusufkaraaslan/Skill_Seekers](https://github.com/yusufkaraaslan/Skill_Seekers)** - Convert documentation websites into Claude Skills
+- **[Agent Skills XYZ](https://agent-skills.xyz/skills)** - Independent hands-on evaluations of Claude Code and Codex skills, comparing no skill, a one-sentence prompt, and the installed skill
 
 ## ✏️ Creating Your First Skill
 
