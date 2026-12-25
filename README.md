@@ -130,6 +130,7 @@ Skills for working with complex file formats:
 | **[get-shit-done](https://github.com/gsd-build/get-shit-done)** | Lightweight meta-prompting, context engineering, and spec-driven development system for Claude Code by TÂCHES |
 
 _More community skills coming soon! Submit a PR to add your skill._
+| **[memetape-skills](https://github.com/yivan26/memetape-skills)** | Generate viral 9:16 AI dance & meme videos from 1-5 photos via the [MemeTape Remote MCP Server](https://memetape.com/mcp) |
 
 ### Tools
 
