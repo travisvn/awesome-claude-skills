@@ -109,6 +109,9 @@ Skills for working with complex file formats:
   - [Blog post about its development](https://blog.fsck.com/2025/10/23/naming-claude-plugins/)
   - Install from `superpowers-marketplace` plugin
 
+- **[skarndb/vibesmena-skills](https://github.com/skarndb/vibesmena-skills)** - Practical vibe-coding skills collection (`vibe-mvp-scope`, `vibe-stop-rage`, `vibe-agents-md`, `vibe-pair-handoff`) distilled from 38 open-source field guides
+  - Companion docs & English overview: [vibesmena.ru/en/](https://vibesmena.ru/en/)
+
 
 ### Individual Skills
 
