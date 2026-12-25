@@ -108,7 +108,7 @@ Skills for working with complex file formats:
   - Uses new techniques that are still being refined and tested (i.e. skills here may change over time)
   - [Blog post about its development](https://blog.fsck.com/2025/10/23/naming-claude-plugins/)
   - Install from `superpowers-marketplace` plugin
-
+- **[neougc/agent-skills](https://github.com/neougc/agent-skills)** - MIT-licensed Claude Code & agent skill pack for AI UGC video ad production: live 15-model cost quotes (`price-check`, zero API key via Streamable HTTP MCP), ad formula lookup, and spend-confirmed shot-by-shot ad remakes.
 
 ### Individual Skills
 
