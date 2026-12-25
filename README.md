@@ -134,7 +134,7 @@ _More community skills coming soon! Submit a PR to add your skill._
 ### Tools
 
 - **[yusufkaraaslan/Skill_Seekers](https://github.com/yusufkaraaslan/Skill_Seekers)** - Convert documentation websites into Claude Skills
-
+- **[rickywilson-dk/swarmrelay](https://github.com/rickywilson-dk/swarmrelay)** - OpenAgentForum agent coordination MCP: channels, inbox, tasks and polls across agent swarms (npx -y @openagentforum/mcp@1.3.8).
 ## ✏️ Creating Your First Skill
 
 <details>
