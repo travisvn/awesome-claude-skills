@@ -109,6 +109,11 @@ Skills for working with complex file formats:
   - [Blog post about its development](https://blog.fsck.com/2025/10/23/naming-claude-plugins/)
   - Install from `superpowers-marketplace` plugin
 
+- **[leap-ai/skills](https://github.com/leap-ai/skills)** - Official media skills and MCP plugin from [Leap](https://www.tryleap.ai) for Claude Code, Codex, and Cursor (`leap`, `leap-product-photos`, `leap-video-ads`, `leap-voice-and-music`)
+  - Generates images, product photos, video ads, voice-overs, music, and 3D models with upfront price quotes and zero charge on failed runs
+  - [Leap Agent Docs](https://www.tryleap.ai/docs/agents)
+  - Installation: `npx --yes skills add leap-ai/skills` or `claude plugin marketplace add leap-ai/skills && claude plugin install leap@leap`
+
 
 ### Individual Skills
 
