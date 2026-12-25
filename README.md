@@ -134,6 +134,7 @@ _More community skills coming soon! Submit a PR to add your skill._
 ### Tools
 
 - **[yusufkaraaslan/Skill_Seekers](https://github.com/yusufkaraaslan/Skill_Seekers)** - Convert documentation websites into Claude Skills
+- **[find-my-arcana](https://github.com/vicmini/find-my-arcana-skill)** - Deterministic Major Arcana tarot birth card, 2027 yearly arcana, compatibility, karmic tail, and 32-number arcana chart skill powered by [Find My Arcana](https://findmyarcana.com).
 
 ## ✏️ Creating Your First Skill
 
