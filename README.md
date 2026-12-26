@@ -133,6 +133,8 @@ _More community skills coming soon! Submit a PR to add your skill._
 
 ### Tools
 
+- **[claude-code-deepseek-skills](https://github.com/yitanwang60-bot/claude-code-deepseek-skills)** - MIT-licensed Claude Code skill and zero-dependency CLI tool (`verify-relay.mjs`) for pairing DeepSeek Reasoner (`deepseek-v4-pro` / `deepseek-v4.1-flash`) with Claude Code workflows and auditing OpenAI/Anthropic-compatible API relays for hidden `37.5x` default-fallback pricing traps.
+
 - **[yusufkaraaslan/Skill_Seekers](https://github.com/yusufkaraaslan/Skill_Seekers)** - Convert documentation websites into Claude Skills
 
 ## ✏️ Creating Your First Skill
