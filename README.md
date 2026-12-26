@@ -109,6 +109,10 @@ Skills for working with complex file formats:
   - [Blog post about its development](https://blog.fsck.com/2025/10/23/naming-claude-plugins/)
   - Install from `superpowers-marketplace` plugin
 
+- **[DevBruceWayne/geo-check](https://github.com/DevBruceWayne/geo-check)** - Zero-dependency SEO, GEO & AI search visibility skill suite (9 specialist skills + router) with a 16-tool native MCP server
+  - Covers crawler access, JSON-LD/@graph schema, llms.txt, 7-platform Maps 90-day plans, Omni-Presence visibility matrix, duplicate-safe pSEO, blog & backlink planning
+  - Live on npm (`@devbrucewayne/geo-check`) and Official MCP Registry (`io.github.DevBruceWayne/geo-check`)
+  - Installation: `npx skills add DevBruceWayne/geo-check`
 
 ### Individual Skills
 
