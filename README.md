@@ -98,6 +98,11 @@ Skills for working with complex file formats:
 
 ### Collections & Libraries
 
+- **[huhoo/cue-awesome](https://github.com/huhoo/cue-awesome)** - 88 Chinese-first research skills with machine-checked gates
+  - A-share disclosure analysis, annual reports, company profiles, contract clauses, long-document translation
+  - Every figure carries a verbatim source anchor; the skill checker refuses drafts without one; data legs run on one unified Cue API key
+  - Install: `npx skills add huhoo/cue-awesome --skill <name>`
+
 - **[obra/superpowers](https://github.com/obra/superpowers)** - Core skills library for Claude Code with 20+ battle-tested skills including TDD, debugging, and collaboration patterns
   - Features `/brainstorm`, `/write-plan`, `/execute-plan` commands and skills-search tool
   - [superpowers-skills](https://github.com/obra/superpowers-skills) - Community-editable skills repository
