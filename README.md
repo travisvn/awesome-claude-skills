@@ -271,7 +271,7 @@ The easiest way to create a skill is to use the built-in `skill-creator`:
 | **Best For**         | Repeatable tasks, document workflows          | Database access, API integrations |
 
 **Use Together**: Skills can create MCP servers! The `mcp-builder` skill helps build high-quality MCP integrations.
-- [IPtorch Patent Search MCP](https://iptorch.com/free-patent-search-connector) - Free remote MCP server for searching 7.2M US and EP mechanical patents and running pay-per-run claim charts.
+- [IPtorch Patent Search MCP](https://iptorch.com/free-patent-search-connector) - Free remote MCP server for searching 6.2M US and EP mechanical patents and running pay-per-run claim charts.
 
 #### Skills vs System Prompts
 
