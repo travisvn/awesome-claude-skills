@@ -44,6 +44,7 @@ This design allows multiple Skills to remain available without overwhelming Clau
 # Or install from local directory
 /plugin add /path/to/skill-directory
 ```
+- [InstaBids Agent Skills](https://github.com/instabids/agent-skills) - 8 pure-utility, zero-telemetry Agent Skills (`npx skills add instabids/agent-skills`) for keyless home-project calculators, Open Home Quote Standard (OHQS v1) bilingual scope forms, HOA 3-bid RFPs, civic storm-recovery kits, and .gov building-permit open data.
 
 ### Claude API
 
