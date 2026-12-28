@@ -128,6 +128,7 @@ Skills for working with complex file formats:
 | **[Expo Skills](https://github.com/expo/skills)** | Official skills by the Expo team for developing Expo apps |
 | **[shadcn/ui](https://ui.shadcn.com/docs/skills)** | Give Claude Code context on shadcn components as well as pattern enforcement |
 | **[get-shit-done](https://github.com/gsd-build/get-shit-done)** | Lightweight meta-prompting, context engineering, and spec-driven development system for Claude Code by TÂCHES |
+| **[hk-property-search](https://github.com/suhuaiyyyy/hk-property-search)** | Live Hong Kong real estate search (360+ official new launches & 100k+ residential resale/rental listings) via free text-only API with residential-only carpark filtering, school net, and MTR search |
 
 _More community skills coming soon! Submit a PR to add your skill._
 
