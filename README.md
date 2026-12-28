@@ -130,6 +130,7 @@ Skills for working with complex file formats:
 | **[get-shit-done](https://github.com/gsd-build/get-shit-done)** | Lightweight meta-prompting, context engineering, and spec-driven development system for Claude Code by TÂCHES |
 
 _More community skills coming soon! Submit a PR to add your skill._
+| **[magpie](https://github.com/motherlodelab/magpie)** | Web scraping CLI and MCP server that turns pages into clean Markdown or schema-driven JSON |
 
 ### Tools
 
