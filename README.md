@@ -128,6 +128,7 @@ Skills for working with complex file formats:
 | **[Expo Skills](https://github.com/expo/skills)** | Official skills by the Expo team for developing Expo apps |
 | **[shadcn/ui](https://ui.shadcn.com/docs/skills)** | Give Claude Code context on shadcn components as well as pattern enforcement |
 | **[get-shit-done](https://github.com/gsd-build/get-shit-done)** | Lightweight meta-prompting, context engineering, and spec-driven development system for Claude Code by TÂCHES |
+| **[multi-model-video-cost-skill](https://github.com/Tommyapi/multi-model-video-cost-skill)** | Zero-dependency Python router and `SKILL.md` for estimating prompt-cached coding-agent spend and routing tasks across 166 LLM, image, and AI video models (Seedance 2.5, Sora 2, Claude 4.6, DeepSeek V4.1) |
 
 _More community skills coming soon! Submit a PR to add your skill._
 
