@@ -109,6 +109,7 @@ Skills for working with complex file formats:
   - [Blog post about its development](https://blog.fsck.com/2025/10/23/naming-claude-plugins/)
   - Install from `superpowers-marketplace` plugin
 
+- **[deskfilehq/claude-skills](https://github.com/deskfilehq/claude-skills)** - Three plain-language office skills for non-coders: inbox triage, meeting notes, and plain-language proofreading.
 
 ### Individual Skills
 
