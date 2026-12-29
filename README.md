@@ -128,6 +128,7 @@ Skills for working with complex file formats:
 | **[Expo Skills](https://github.com/expo/skills)** | Official skills by the Expo team for developing Expo apps |
 | **[shadcn/ui](https://ui.shadcn.com/docs/skills)** | Give Claude Code context on shadcn components as well as pattern enforcement |
 | **[get-shit-done](https://github.com/gsd-build/get-shit-done)** | Lightweight meta-prompting, context engineering, and spec-driven development system for Claude Code by TÂCHES |
+| **[prompt-compressor](https://github.com/Stason1985/prompt-compressor/tree/main/skills/prompt-compressor)** | Compresses verbose prompts to save 20-60% of tokens without losing facts. Includes SKILL.md, CLI and an MCP server (MIT, npm: prompt-compressor-spru) |
 
 _More community skills coming soon! Submit a PR to add your skill._
 
