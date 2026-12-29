@@ -133,6 +133,7 @@ _More community skills coming soon! Submit a PR to add your skill._
 
 ### Tools
 
+- **[dss-time/repo-doctor-skills](https://github.com/dss-time/repo-doctor-skills)** - Zero-dependency offline Skill security & context-tax auditor (`npx repo-doctor-skills skills audit --installed`) plus guarded repair Skills with Scope Gate, isolated Git worktrees, and SHA-256 bound PR verification receipts
 - **[yusufkaraaslan/Skill_Seekers](https://github.com/yusufkaraaslan/Skill_Seekers)** - Convert documentation websites into Claude Skills
 
 ## ✏️ Creating Your First Skill
