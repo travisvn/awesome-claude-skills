@@ -129,6 +129,9 @@ Skills for working with complex file formats:
 | **[shadcn/ui](https://ui.shadcn.com/docs/skills)** | Give Claude Code context on shadcn components as well as pattern enforcement |
 | **[get-shit-done](https://github.com/gsd-build/get-shit-done)** | Lightweight meta-prompting, context engineering, and spec-driven development system for Claude Code by TÂCHES |
 
+| **[customer-agent-prompting](https://github.com/Heppu-AI-Oy/heppu-dev/tree/main/skills/customer-agent-prompting)** | MIT-0 contract template, tool/platform limits checklist, and 7-case test suite for customer-facing voice and chat AI agent prompts |
+| **[heppu-dev](https://github.com/Heppu-AI-Oy/heppu-dev/tree/main/skills/heppu-dev)** | Build, test with simulated callers, and publish EU-hosted voice AI agents from the CLI |
+
 _More community skills coming soon! Submit a PR to add your skill._
 
 ### Tools
