@@ -110,6 +110,11 @@ Skills for working with complex file formats:
   - Install from `superpowers-marketplace` plugin
 
 
+- **[Rabbithole-llc/postkey-claude-plugin](https://github.com/Rabbithole-llc/postkey-claude-plugin)** - 6 official Claude skills and an OAuth 2.1 remote MCP server (`https://postkey.pro/mcp`) for official-API Instagram, Messenger, and X DM automation plus 21-network post scheduling
+  - Live in Claude's official plugin directory (free tier included; works on Claude Free and paid plans)
+  - Includes untrusted-data wrapping for live DMs/comments and human-in-the-loop approval queues before publishing replies or activating automations
+  - [Postkey MCP Docs](https://postkey.pro/docs/mcp)
+
 ### Individual Skills
 
 > These will be broken down into categories once there are enough community skills available to list
