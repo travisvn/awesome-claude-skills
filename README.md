@@ -72,6 +72,7 @@ Skills for working with complex file formats:
 - **[algorithmic-art](https://github.com/anthropics/skills/tree/main/skills/algorithmic-art)** - Create generative art using p5.js with seeded randomness, flow fields, and particle systems
 - **[canvas-design](https://github.com/anthropics/skills/tree/main/skills/canvas-design)** - Design beautiful visual art in .png and .pdf formats using design philosophies
 - **[slack-gif-creator](https://github.com/anthropics/skills/tree/main/skills/slack-gif-creator)** - Create animated GIFs optimized for Slack's size constraints
+- **[gikyapi-skills](https://github.com/GikyAPI/gikyapi-skills)** - 26 MIT-licensed multimodal generative media skills (image, video, music & 3D workflows including Seedance 2.5, Kling 4.0, Nano Banana 3, Suno, Udio) with pre-submit USD cost verification via [Giky API](https://gikyapi.com/).
 
 ### Development
 
