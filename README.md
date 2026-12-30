@@ -128,6 +128,7 @@ Skills for working with complex file formats:
 | **[Expo Skills](https://github.com/expo/skills)** | Official skills by the Expo team for developing Expo apps |
 | **[shadcn/ui](https://ui.shadcn.com/docs/skills)** | Give Claude Code context on shadcn components as well as pattern enforcement |
 | **[get-shit-done](https://github.com/gsd-build/get-shit-done)** | Lightweight meta-prompting, context engineering, and spec-driven development system for Claude Code by TÂCHES |
+| **[warerushai-mcp](https://github.com/gastom1987-prog/WareRushAI-Public/tree/main/skills/warerushai-mcp)** | Official Claude Code Skill & OAuth 2.1 Remote MCP server (com.warerushai/warerushai) for querying live multi-warehouse inventory, multichannel e-commerce orders, and 60+ European courier shipments |
 
 _More community skills coming soon! Submit a PR to add your skill._
 
