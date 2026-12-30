@@ -110,6 +110,10 @@ Skills for working with complex file formats:
   - Install from `superpowers-marketplace` plugin
 
 
+- **[MoonlightClarity/blackice-skills](https://github.com/MoonlightClarity/blackice-skills)** - 156 portable reasoning, verification, root-cause debugging, research, and first-principles (`fp-*`) Agent Skills exported from [BLACKICE](https://github.com/MoonlightClarity/BLACKICE) (`v3.0.28`, Apache-2.0)
+  - Includes 75 general engineering/verification/analysis skills plus 81 composable first-principles modules (`fp-*`) with full version provenance (`PROVENANCE.json`)
+  - Installation: `npx skills add MoonlightClarity/blackice-skills` or `claude plugin marketplace add https://github.com/MoonlightClarity/blackice-skills`
+
 ### Individual Skills
 
 > These will be broken down into categories once there are enough community skills available to list
