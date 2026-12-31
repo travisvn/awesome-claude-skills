@@ -79,6 +79,7 @@ Skills for working with complex file formats:
 - **[web-artifacts-builder](https://github.com/anthropics/skills/tree/main/skills/web-artifacts-builder)** - Build complex claude.ai HTML artifacts using React, Tailwind CSS, and shadcn/ui components
 - **[mcp-builder](https://github.com/anthropics/skills/tree/main/skills/mcp-builder)** - Guide for creating high-quality MCP servers to integrate external APIs and services
 - **[webapp-testing](https://github.com/anthropics/skills/tree/main/skills/webapp-testing)** - Test local web applications using Playwright for UI verification and debugging
+- **[codexbuddy](https://github.com/hhwyt/codex-buddy/tree/main/skills/codexbuddy)** - Install OpenAI Codex, switch model providers (OpenAI, DeepSeek, Zhipu, Kimi, Qwen, MiniMax, custom endpoints), manage isolated desktop profiles, and back up/restore config on macOS & Windows (Skill licensed under MIT-0)
 
 ### Communication
 
