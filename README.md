@@ -128,6 +128,8 @@ Skills for working with complex file formats:
 | **[Expo Skills](https://github.com/expo/skills)** | Official skills by the Expo team for developing Expo apps |
 | **[shadcn/ui](https://ui.shadcn.com/docs/skills)** | Give Claude Code context on shadcn components as well as pattern enforcement |
 | **[get-shit-done](https://github.com/gsd-build/get-shit-done)** | Lightweight meta-prompting, context engineering, and spec-driven development system for Claude Code by TÂCHES |
+| **[llm-json-healer](https://github.com/aw3703/batchin-public/tree/main/skills/llm-json-healer)** | Deterministic string-aware PDA JSON repair and schema validation for malformed LLM tool outputs in Python and TypeScript |
+| **[zdr-secret-guard](https://github.com/aw3703/batchin-public/tree/main/skills/zdr-secret-guard)** | Zero-dependency local secret/PII prompt redaction and RFC-0002 hedged streaming toolkit for coding agents |
 
 _More community skills coming soon! Submit a PR to add your skill._
 
