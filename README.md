@@ -128,6 +128,7 @@ Skills for working with complex file formats:
 | **[Expo Skills](https://github.com/expo/skills)** | Official skills by the Expo team for developing Expo apps |
 | **[shadcn/ui](https://ui.shadcn.com/docs/skills)** | Give Claude Code context on shadcn components as well as pattern enforcement |
 | **[get-shit-done](https://github.com/gsd-build/get-shit-done)** | Lightweight meta-prompting, context engineering, and spec-driven development system for Claude Code by TÂCHES |
+| **[everylandmark](https://github.com/AlbertAZ1992/every-landmark)** | Discover city landmarks and compile editable dual-LOD low-poly 3D GLB models (`near.glb` & `far.glb`) with a zero-dependency Node.js 22 builder and rights-review workflow (includes 42 reviewed models across 31 cities) |
 
 _More community skills coming soon! Submit a PR to add your skill._
 
