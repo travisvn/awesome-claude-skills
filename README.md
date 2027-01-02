@@ -214,6 +214,7 @@ The easiest way to create a skill is to use the built-in `skill-creator`:
 
 - [What are Skills?](https://support.claude.com/en/articles/12512176-what-are-skills) - Official support article explaining Claude Skills
 - [Using Skills in Claude](https://support.claude.com/en/articles/12512180-using-skills-in-claude) - How to enable and use skills
+- [Design Context](https://neocortexai.in/design-context) - Chrome extension to extract DESIGN.md specs, Tailwind v4 tokens, typography, and color palettes from any live page for Claude Code.
 
 ### Documentation
 
