@@ -128,6 +128,7 @@ Skills for working with complex file formats:
 | **[Expo Skills](https://github.com/expo/skills)** | Official skills by the Expo team for developing Expo apps |
 | **[shadcn/ui](https://ui.shadcn.com/docs/skills)** | Give Claude Code context on shadcn components as well as pattern enforcement |
 | **[get-shit-done](https://github.com/gsd-build/get-shit-done)** | Lightweight meta-prompting, context engineering, and spec-driven development system for Claude Code by TÂCHES |
+| **[ywave-drama-pipeline](https://github.com/yuanweizhang94-crypto/ywave-studio-kit/tree/main/skills/ywave-drama-pipeline)** | End-to-end AI video & short-drama production skill + MCP/CLI toolkit for Seedance 2.6, HappyWan 45s & Kling 4.5 with CapCut/Jianying and DaVinci Resolve FCPXML export |
 
 _More community skills coming soon! Submit a PR to add your skill._
 
