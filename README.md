@@ -128,6 +128,7 @@ Skills for working with complex file formats:
 | **[Expo Skills](https://github.com/expo/skills)** | Official skills by the Expo team for developing Expo apps |
 | **[shadcn/ui](https://ui.shadcn.com/docs/skills)** | Give Claude Code context on shadcn components as well as pattern enforcement |
 | **[get-shit-done](https://github.com/gsd-build/get-shit-done)** | Lightweight meta-prompting, context engineering, and spec-driven development system for Claude Code by TÂCHES |
+| **[duomika-game-skills](https://github.com/duomika-ai/duomika-game-skills)** | Browser game engineering skill (`SKILL.md` + `.cursor/rules`) for building responsive, zero-dependency HTML5 Canvas, Three.js, and PlayCanvas games with DPR scaling, mobile touch controls, Web Audio synth, and optional free ad-free deployment |
 
 _More community skills coming soon! Submit a PR to add your skill._
 
