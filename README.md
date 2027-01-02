@@ -134,6 +134,7 @@ _More community skills coming soon! Submit a PR to add your skill._
 ### Tools
 
 - **[yusufkaraaslan/Skill_Seekers](https://github.com/yusufkaraaslan/Skill_Seekers)** - Convert documentation websites into Claude Skills
+- **[Artificial-Persona/persona-pack](https://github.com/Artificial-Persona/persona-pack)** - MIT-licensed zero-dependency CLI to preview, install, and check shared project `SKILL.md` packs across Claude Code and Codex and detect drift
 
 ## ✏️ Creating Your First Skill
 
